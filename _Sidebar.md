@@ -1,7 +1,7 @@
 - [Home](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202414_E08/wiki)
 
 ## Semana 1
-- [Mapa de historias de usuario]()
+- [Mapa de historias de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Mapa-de-historias-de-usuario)
 - [Acta de constitución]()
 
 ## Semana 2
