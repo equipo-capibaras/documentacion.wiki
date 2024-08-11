@@ -10,7 +10,7 @@
 
 ## Flujo
 
-![image](https://github.com/user-attachments/assets/eb656357-3213-477b-a005-b66d9bf45795)
+![image](https://github.com/user-attachments/assets/8e993b95-d9da-428e-b6b7-09cb4c6ed3f1)
 
 ## Acuerdos
 
