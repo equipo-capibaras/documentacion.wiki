@@ -8,24 +8,13 @@
 | Ramírez Restrepo | Camilo | c.ramirezr2@uniandes.edu.co | [CamiloRamirezR](https://github.com/CamiloRamirezR) |
 | Pambor | Tim Ulf | t.pambor@uniandes.edu.co | [tpambor](https://github.com/tpambor) |
 
-[Tablero del proyecto](https://github.com/orgs/equipo-capibaras/projects/1)
-
-## Semana 1
-- [Mapa de historias de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Mapa-de-historias-de-usuario)
-- [Acta de constitución](https://github.com/equipo-capibaras/documentacion/wiki/Acta-de-constituci%C3%B3n)
-- [Backlog](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
+## Gestión del equipo
+- [Tablero del proyecto](https://github.com/orgs/equipo-capibaras/projects/1)
 - [Canvas de equipo](https://github.com/equipo-capibaras/documentacion/wiki/Canvas-de-equipo)
 
-## Semana 2
+## Constitución del proyecto
+- [Acta de constitución](https://github.com/equipo-capibaras/documentacion/wiki/Acta-de-constituci%C3%B3n)
 
-## Semana 3
-
-## Semana 4
-
-## Semana 5
-
-## Semana 6
-
-## Semana 7
-
-## Semana 8
+## Backlog
+- [Mapa de historias de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Mapa-de-historias-de-usuario)
+- [Backlog](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
