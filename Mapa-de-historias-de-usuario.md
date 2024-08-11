@@ -1,4 +1,4 @@
-Anotaciones importantes:
+**Anotaciones importantes:**
 
 * No se identificaron todas las historias de usuario sino las más relevantes. El ejercicio se hizo sobre todo con el fin de entender mejor, a un nivel muy general, el problema. 
 * Las épicas y actividades con un celular significa que pertenecen a la app móvil. Aquellas con un computador pertenecen a la app web. Finalmente aquellas con los pertenecen tanto a la app web como a la móvil.
