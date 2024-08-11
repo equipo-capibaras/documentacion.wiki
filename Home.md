@@ -11,6 +11,7 @@
 ## Gestión del equipo
 - [Tablero del proyecto](https://github.com/orgs/equipo-capibaras/projects/1)
 - [Canvas de equipo](https://github.com/equipo-capibaras/documentacion/wiki/Canvas-de-equipo)
+- [Flujo de trabajo](https://github.com/equipo-capibaras/documentacion/wiki/Flujo-de-trabajo)
 
 ## Constitución del proyecto
 - [Acta de constitución](https://github.com/equipo-capibaras/documentacion/wiki/Acta-de-constituci%C3%B3n)
