@@ -19,3 +19,6 @@
 ## Backlog
 - [Mapa de historias de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Mapa-de-historias-de-usuario)
 - [Backlog](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
+
+## Entendimiento del problema
+
