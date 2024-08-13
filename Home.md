@@ -21,4 +21,4 @@
 - [Backlog](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
 
 ## Entendimiento del problema
-
+- [Objetivos de negocio](https://github.com/equipo-capibaras/documentacion/wiki/Objetivos-de-negocio)
