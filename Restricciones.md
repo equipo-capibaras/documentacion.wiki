@@ -3,4 +3,4 @@ A continuación, se presentan las restricciones de negocio y de tecnología iden
 
 # Restricciones de negocio
 
-# Restricciones de tecmología
+# Restricciones de tecnología
