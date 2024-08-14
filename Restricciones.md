@@ -16,8 +16,8 @@ A continuación, se presentan las restricciones de negocio y de tecnología iden
 |-----------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Descripción de la restricción**                                                 | Solo se cuenta con 8 semanas para desarrollar la primera versión de la aplicación una vez se tenga la arquitectura lista                                                                                                                               |
 | **Usuario que expresa la restricción**                                            | Director de ABCall                                                                                                                                                                                                                                     |
-| **Justificación para esta restricción**                                           | Se debe contar con un prototipo funcional al finalizar las 8 semanas debido a presupuesto limitado                                                                                                                                                     |
-| **Cómo considera que pueda afectar la arquitectura del sistema esta restricción** | Se debe seguir una metodología ágil para el desarrollo, se debe desarrollar con enfoque en la modularidad para facilitar la implementación y las pruebas, se podría requerir la priorización de componentes críticos sobre características adicionales |
+| **Justificación para esta restricción**                                           | Se debe contar con un MVP al finalizar las 8 semanas debido a presupuesto limitado                                                                                                                                                     |
+| **Cómo considera que pueda afectar la arquitectura del sistema esta restricción** | Se debe seguir una metodología ágil para el desarrollo, se debe desarrollar con enfoque en la modularidad para facilitar la implementación y las pruebas, se podría requerir la priorización de componentes críticos sobre características deseable |
 
 ## Restricción 3
 | Item                                                                              | Descripción                                                                                                                                                                                                                                   |
@@ -31,22 +31,14 @@ A continuación, se presentan las restricciones de negocio y de tecnología iden
 # Restricciones de tecnología
 
 ## Restricción 1
-| Item                                                                              | Descripción                                                                                                                                                                                  |
-|-----------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Descripción de la restricción**                                                 | El proyecto debe incluir el desarrollo de una aplicación web y una aplicación móvil                                                                                                          |
-| **Usuario que expresa la restricción**                                            | CTO de ABCall                                                                                                                                                                                |
-| **Justificación para esta restricción**                                           | Las aplicaciones web y móvil ofrecen diferentes funcionalidades tanto para los usuarios de los clientes como para los agentes de ABCall                                                      |
-| **Cómo considera que pueda afectar la arquitectura del sistema esta restricción** | Se debe contar con un modulo de autenticación y autorización que permita acceder a las diferentes funcionalidades dependiendo del rol del usuario que use cualquiera de las dos aplicaciones |
-
-## Restricción 2
 | Item                                                                              | Descripción                                                                                                               |
 |-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|
-| **Descripción de la restricción**                                                 | La aplicación móvil solo se desarrollará para el sistema operativo Android                                                |
+| **Descripción de la restricción**                                                 | La aplicación móvil solo se desarrollará para el sistema operativo Android, que cuente mínimo con versión Oreo, API 26.                                               |
 | **Usuario que expresa la restricción**                                            | CTO de ABCall                                                                                                             |
-| **Justificación para esta restricción**                                           | Android es la plataforma mas utilizada en la región objetivo (Latinoamérica), por ende se prioriza este sistema operativo |
-| **Cómo considera que pueda afectar la arquitectura del sistema esta restricción** | La arquitectura de la aplicación móvil debe ser optimizada específicamente para dispositivos Android                      |
+| **Justificación para esta restricción**                                           | Android es la plataforma mas utilizada en la región objetivo (Latinoamérica), por ende se prioriza este sistema operativo, y la versión Oreo o superior es utilizada por el 96% de los usuarios Android. |
+| **Cómo considera que pueda afectar la arquitectura del sistema esta restricción** | La arquitectura de la aplicación móvil debe ser optimizada específicamente para dispositivos Android, versión Oreo o superior.                      |
 
-## Restricción 3
+## Restricción 2
 | Item                                                                              | Descripción                                                                                                           |
 |-----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
 | **Descripción de la restricción**                                                 | El backend debe ser desplegado en la nube                                                                             |
@@ -54,7 +46,7 @@ A continuación, se presentan las restricciones de negocio y de tecnología iden
 | **Justificación para esta restricción**                                           | Permite escalabilidad, alta disponibilidad y flexibilidad                                                             |
 | **Cómo considera que pueda afectar la arquitectura del sistema esta restricción** | Se debe diseñar pensando en una aplicación nativa en la nube, se puede generar dependencia de un proveedor especifico |
 
-## Restricción 4
+## Restricción 3
 | Item                                                                              | Descripción                                                                           |
 |-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
 | **Descripción de la restricción**                                                 | La aplicación web debe ser desarrollada usando el framework Angular                   |
@@ -62,7 +54,7 @@ A continuación, se presentan las restricciones de negocio y de tecnología iden
 | **Justificación para esta restricción**                                           | Es el Framework que domina el equipo que será encargado de mantener la aplicación web |
 | **Cómo considera que pueda afectar la arquitectura del sistema esta restricción** | No debería afectar la arquitectura de la aplicación                                   |
 
-## Restricción 5
+## Restricción 4
 | Item                                                                              | Descripción                                                                            |
 |-----------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | **Descripción de la restricción**                                                 | La aplicación móvil debe ser desarrollada en el lenguaje Kotlin                        |
