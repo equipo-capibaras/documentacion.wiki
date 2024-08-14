@@ -22,3 +22,4 @@
 
 ## Entendimiento del problema
 - [Objetivos de negocio](https://github.com/equipo-capibaras/documentacion/wiki/Objetivos-de-negocio)
+- [Restricciones de negocio y de tecnología](https://github.com/equipo-capibaras/documentacion/wiki/Restricciones)
