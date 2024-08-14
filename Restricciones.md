@@ -61,3 +61,11 @@ A continuación, se presentan las restricciones de negocio y de tecnología iden
 | **Usuario que expresa la restricción**                                            | CTO de ABCall                                                                          |
 | **Justificación para esta restricción**                                           | Es el lenguaje que domina el equipo que será encargado de mantener la aplicación móvil |
 | **Cómo considera que pueda afectar la arquitectura del sistema esta restricción** | No debería afectar la arquitectura de la aplicación                                    |
+
+## Restricción 5
+| Item                                                                              | Descripción                                                                            |
+|-----------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| **Descripción de la restricción**                                                 | Los servicios back serán desarrollados en el framework Flask.|
+| **Usuario que expresa la restricción**                                            | CTO de ABCall                                                                          |
+| **Justificación para esta restricción**                                           | Es el framework que domina el equipo desarrollador. |
+| **Cómo considera que pueda afectar la arquitectura del sistema esta restricción** | No debería afectar la arquitectura de la aplicación                                    |
