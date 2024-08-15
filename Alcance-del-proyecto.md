@@ -89,3 +89,20 @@ Contando con un equipo de 4 personas, cada uno con 12 horas por semana disponibl
 | 6 | Actualización board del proyecto | 1.4.1 | 2 |
 | 6 | Showcase | 5.1 | 3 |
 | 6 | Asistencia sesión sincrónica | 5.2 | 4 |
+| 7 | Versión final del prototipo web | 4.1 | 10 |
+| 7 | Versión final del prototipo móvil | 4.2 | 10 |
+| 7 | Resultados finales de experimentación | 3.5.2 | 7 |
+| 7 | Documento de arquitectura ajustado | 3.2 | 4 |
+| 7 | Versión inicial del plan de trabajo para los sprints 1, 2 y 3 | 1.4.2 | 4 |
+| 7 | Versión inicial del detalle de historias de usuario, refinadas para el Sprint 1 | 1.4.1.1.2 | 4 |
+| 7 | Actualización board del proyecto | 1.4.1 | 2 |
+| 7 | Showcase | 5.1 | 3 |
+| 7 | Asistencia sesión sincrónica | 5.2 | 4 |
+| 8 | Documento final de arquitectura | 3.2 | 10 |
+| 8 | Historias de usuario detalladas del Sprint 1 del Proyecto 2 | 1.4.1.1.2 | 5 |
+| 8 | Documentación técnica prototipo | 4.3 | 8 |
+| 8 | Guia de usuario | 4.4 | 8 |
+| 8 | Documento de lecciones aprendidas Proyecto I | 1.4.3 | 8 |
+| 8 | Actualización board del proyecto | 1.4.1 | 2 |
+| 8 | Showcase | 5.1 | 3 |
+| 8 | Asistencia sesión sincrónica | 5.2 | 4 |
