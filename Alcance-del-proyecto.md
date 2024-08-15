@@ -77,7 +77,7 @@ Contando con un equipo de 4 personas, cada uno con 12 horas por semana disponibl
 | 4 | Asistencia sesión sincrónica | 5.2 | 4 |
 | 5 | Refinamiento modelos de arquiectura (vista funcional, despliegue e información) | 3.2 | 9 |
 | 5 | Refinamiento modelos con patrones de diseño y relación con ASRs | 3.4 | 14 |
-| 5 | Diseño final experimentos | 12 |
+| 5 | Diseño final experimentos | 3.5.1 | 12 |
 | 5 | Refinamiento estrategia de pruebas | 2 | 4 |
 | 5 | Actualización board del proyecto | 1.4.1 | 2 |
 | 5 | Showcase | 5.1 | 3 |
