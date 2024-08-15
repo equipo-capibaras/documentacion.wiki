@@ -75,4 +75,17 @@ Contando con un equipo de 4 personas, cada uno con 12 horas por semana disponibl
 | 4 | Actualización board del proyecto | 1.4.1 | 2 |
 | 4 | Showcase | 5.1 | 3 |
 | 4 | Asistencia sesión sincrónica | 5.2 | 4 |
-
+| 5 | Refinamiento modelos de arquiectura (vista funcional, despliegue e información) | 3.2 | 9 |
+| 5 | Refinamiento modelos con patrones de diseño y relación con ASRs | 3.4 | 14 |
+| 5 | Diseño final experimentos | 12 |
+| 5 | Refinamiento estrategia de pruebas | 2 | 4 |
+| 5 | Actualización board del proyecto | 1.4.1 | 2 |
+| 5 | Showcase | 5.1 | 3 |
+| 5 | Asistencia sesión sincrónica | 5.2 | 4 |
+| 6 | Avance de la ejecución de los experimentos de arquitectura sobre validación de ASR | 3.5.2 | 12 |
+| 6 | Avance prototipo web | 4.1 | 12 |
+| 6 | Avance prototipo móvil | 4.2 | 12 |
+| 6 | Documento de arquitectura ajustado | 3.2 | 3 |
+| 6 | Actualización board del proyecto | 1.4.1 | 2 |
+| 6 | Showcase | 5.1 | 3 |
+| 6 | Asistencia sesión sincrónica | 5.2 | 4 |
