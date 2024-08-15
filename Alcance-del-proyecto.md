@@ -37,7 +37,8 @@ Para la EDT se tienen en cuenta solo los entregables del proyecto final 1, más 
 5.1.	Video - Responsable: Viviana <br>
 5.2.	Asistencia a sesión sincrónica - Responsable: N/A <br>
 
-
 ## Árbol
+![Proyecto final 1 - EDT](https://github.com/user-attachments/assets/5d80d7a3-4106-4b47-8ecd-428d07e6d451)
+
 
 # Estimación esfuerzo actividades
