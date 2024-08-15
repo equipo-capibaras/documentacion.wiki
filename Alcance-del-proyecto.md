@@ -23,6 +23,7 @@ Para la EDT se tienen en cuenta solo los entregables del proyecto final 1, más 
 3.	Arquitectura del sistema <br>
 3.1.	Visión de arquitectura - Responsable: Viviana <br>
 3.2.	Modelos de arquitectura - Responsable: Viviana <br>
+3.3.    Definición tecnologías a utilizar - Responsable: Tim <br> 
 3.3.	Escenarios de calidad - Responsable: Tim <br>
 3.4.	Diseño y justificación de patrones - Responsable: Viviana <br>
 3.5.	Experimentación <br>
@@ -38,14 +39,14 @@ Para la EDT se tienen en cuenta solo los entregables del proyecto final 1, más 
 5.2.	Asistencia a sesión sincrónica - Responsable: N/A <br>
 
 ## Árbol
-![Proyecto final 1 - EDT](https://github.com/user-attachments/assets/5d80d7a3-4106-4b47-8ecd-428d07e6d451)
+![Proyecto final 1 - EDT (1)](https://github.com/user-attachments/assets/4a70d604-7974-4f84-b72b-6b50ab884572)
 
 
 # Estimación esfuerzo actividades
 
 Contando con un equipo de 4 personas, cada uno con 12 horas por semana disponibles, lo que da un total de 48 horas por semana.
 
-| Semana | Actividad | Actividad asociada EDT | Estimado horas |
+| Semana | Actividad | Entregable asociado EDT | Estimado horas |
 |--|--|--|--|
 | 1 | Épicas y features asociados al proyecto | 1.4.1.1 | 16 |
 | 1 | Acta de constitución | 1.1 | 20 |
@@ -53,9 +54,25 @@ Contando con un equipo de 4 personas, cada uno con 12 horas por semana disponibl
 | 1 | Showcase | 5.1 | 2 |
 | 1 | Asistencia sesión sincrónica | 5.2 | 4 |
 | 2 | Documento del alcance | 1.2 | 9 |
-| 2 | Hoja de trabajo con objetivos, restricciones y requisitos de calidad | 1.3. | 9 |
+| 2 | Hoja de trabajo con objetivos, restricciones y requisitos de calidad | 1.3. | 8 |
 | 2 | Documento de estrategia de pruebas | 2 | 11 |
 | 2 | Visión de arquitectura | 3.1 | 11 |
-| 2 | Actualización board del proyecto | 1.4.1 | 1 |
+| 2 | Actualización board del proyecto | 1.4.1 | 2 |
 | 2 | Showcase | 5.1 | 3 |
 | 2 | Asistencia sesión sincrónica | 5.2 | 4 |
+| 3 | Escenarios de calidad | 3.3 | 12 |
+| 3 | Historias de usuario en alto nivel | 1.4.1.1.2 | 9 |
+| 3 | Historias de usuario de arquitectura detalladas | 1.4.1.1.1 | 12 |
+| 3 | Actualización documento de estrategia de pruebas | 2 | 4 |
+| 3 | Definición de frameworks y ambientes | 3.3 | 2 |
+| 3 | Actualización board del proyecto | 1.4.1 | 2 |
+| 3 | Showcase | 5.1 | 3 |
+| 3 | Asistencia sesión sincrónica | 5.2 | 4 |
+| 4 | Modelos de arquitectura (vista funcional, despliegue e información) | 3.2 | 9 |
+| 4 | Modelos con patrones de diseño y relación con ASRs | 3.4 | 14 |
+| 4 | Propuesta de experimentación | 3.5.1 | 12 |
+| 4 | Refinamiento estrategia de pruebas | 2 | 4 |
+| 4 | Actualización board del proyecto | 1.4.1 | 2 |
+| 4 | Showcase | 5.1 | 3 |
+| 4 | Asistencia sesión sincrónica | 5.2 | 4 |
+
