@@ -1,0 +1,43 @@
+# EDT
+
+Para la EDT se tienen en cuenta solo los entregables del proyecto final 1, más actividades académicas extra.
+
+## Tabular
+
+1. Gerencia de proyectos <br>
+1.1.	Acta de constitución - Responsable: Camilo <br>
+1.2.	Documento de alcance <br>
+&emsp; 1.2.1.	Estructura de División del Trabajo en formato árbol - Responsable: Laura <br>
+&emsp; 1.2.2.	Estructura de División del Trabajo en formato tabular - Responsable: Laura <br> 
+1.3.	Hoja de trabajo con objetivos, restricciones y requisitos de calidad - Responsable: Camilo <br>
+1.4.	Gestión del proyecto y reportes <br>
+&emsp; 1.4.1.	Tableros <br>
+&emsp;&emsp; 1.4.1.1.	Tablero funcional <br>
+&emsp;&emsp;&emsp; 1.4.1.1.1.	Historias de arquitectura - Responsable: Tim <br>
+&emsp;&emsp;&emsp; 1.4.1.1.2.	Historias de usuario web y móvil - Responsable: Tim <br>
+&emsp;&emsp; 1.4.1.2.	Tablero de gestión - Responsable: Tim <br>
+&emsp; 1.4.2.	Versión inicial plan de trabajo sprints 1, 2 y 3 - Responsable: Viviana <br>
+&emsp; 1.4.3.	Lecciones Aprendidas - Responsable: Camilo <br>
+2.	Documento de estrategia de pruebas - Responsable: Camilo <br>
+3.	Arquitectura del sistema <br>
+3.1.	Visión de arquitectura - Responsable: Viviana <br>
+3.2.	Modelos de Arquitectura - Responsable: Viviana <br>
+3.3.	Escenarios de calidad - Responsable: Tim <br>
+3.4.	Diseño detallado de arquitectura <br>
+&emsp; 3.4.1.	Diseño y justificación de patrones - Responsable: Viviana <br>
+3.5.	Experimentación <br>
+&emsp; 3.5.1.	Diseño experimentos - Responsable: Tim <br>
+&emsp; 3.5.2.	Ejecución experimentos - Responsable: Viviana <br>
+4.	Desarrollo del prototipo <br>
+4.1.	Prototipo Web - Responsable: Laura <br>
+4.2.	Prototipo Móvil - Responsable: Laura <br>
+4.3.	Documentación técnica - Responsable: Laura <br>
+4.4.	Guía de usuario - Responsable: Camilo <br>
+5.	Actividades académicas semanales <br>
+5.1.	Video - Responsable: Viviana <br>
+5.2.	Asistencia a sesión sincrónica - Responsable: N/A <br>
+
+
+## Árbol
+
+# Estimación esfuerzo actividades
