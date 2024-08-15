@@ -18,19 +18,19 @@ Para la EDT se tienen en cuenta solo los entregables del proyecto final 1, más 
 &emsp;&emsp;&emsp; 1.4.1.1.2.	Historias de usuario web y móvil - Responsable: Tim <br>
 &emsp;&emsp; 1.4.1.2.	Tablero de gestión - Responsable: Tim <br>
 &emsp; 1.4.2.	Versión inicial plan de trabajo sprints 1, 2 y 3 - Responsable: Viviana <br>
-&emsp; 1.4.3.	Lecciones Aprendidas - Responsable: Camilo <br>
+&emsp; 1.4.3.	Lecciones aprendidas - Responsable: Camilo <br>
 2.	Documento de estrategia de pruebas - Responsable: Camilo <br>
 3.	Arquitectura del sistema <br>
 3.1.	Visión de arquitectura - Responsable: Viviana <br>
-3.2.	Modelos de Arquitectura - Responsable: Viviana <br>
+3.2.	Modelos de arquitectura - Responsable: Viviana <br>
 3.3.	Escenarios de calidad - Responsable: Tim <br>
 3.4.	Diseño y justificación de patrones - Responsable: Viviana <br>
 3.5.	Experimentación <br>
 &emsp; 3.5.1.	Diseño experimentos - Responsable: Tim <br>
 &emsp; 3.5.2.	Ejecución experimentos - Responsable: Viviana <br>
 4.	Desarrollo del prototipo <br>
-4.1.	Prototipo Web - Responsable: Laura <br>
-4.2.	Prototipo Móvil - Responsable: Laura <br>
+4.1.	Prototipo web - Responsable: Laura <br>
+4.2.	Prototipo móvil - Responsable: Laura <br>
 4.3.	Documentación técnica - Responsable: Laura <br>
 4.4.	Guía de usuario - Responsable: Camilo <br>
 5.	Actividades académicas semanales <br>
