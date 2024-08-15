@@ -42,3 +42,20 @@ Para la EDT se tienen en cuenta solo los entregables del proyecto final 1, más 
 
 
 # Estimación esfuerzo actividades
+
+Contando con un equipo de 4 personas, cada uno con 12 horas por semana disponibles, lo que da un total de 48 horas por semana.
+
+| Semana | Actividad | Actividad asociada EDT | Estimado horas |
+|--|--|--|--|
+| 1 | Épicas y features asociados al proyecto | 1.4.1.1 | 16 |
+| 1 | Acta de constitución | 1.1 | 20 |
+| 1 | Creación y llenado tableros | 1.4.1 | 6 |
+| 1 | Showcase | 5.1 | 2 |
+| 1 | Asistencia sesión sincrónica | 5.2 | 4 |
+| 2 | Documento del alcance | 1.2 | 9 |
+| 2 | Hoja de trabajo con objetivos, restricciones y requisitos de calidad | 1.3. | 9 |
+| 2 | Documento de estrategia de pruebas | 2 | 11 |
+| 2 | Visión de arquitectura | 3.1 | 11 |
+| 2 | Actualización board del proyecto | 1.4.1 | 1 |
+| 2 | Showcase | 5.1 | 3 |
+| 2 | Asistencia sesión sincrónica | 5.2 | 4 |
