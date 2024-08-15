@@ -9,6 +9,7 @@ Para la EDT se tienen en cuenta solo los entregables del proyecto final 1, más 
 1.2.	Documento de alcance <br>
 &emsp; 1.2.1.	Estructura de División del Trabajo en formato árbol - Responsable: Laura <br>
 &emsp; 1.2.2.	Estructura de División del Trabajo en formato tabular - Responsable: Laura <br> 
+&emsp; 1.2.3.	Estimación tiempo actividades - Responsable: Laura <br> 
 1.3.	Hoja de trabajo con objetivos, restricciones y requisitos de calidad - Responsable: Camilo <br>
 1.4.	Gestión del proyecto y reportes <br>
 &emsp; 1.4.1.	Tableros <br>
@@ -23,8 +24,7 @@ Para la EDT se tienen en cuenta solo los entregables del proyecto final 1, más 
 3.1.	Visión de arquitectura - Responsable: Viviana <br>
 3.2.	Modelos de Arquitectura - Responsable: Viviana <br>
 3.3.	Escenarios de calidad - Responsable: Tim <br>
-3.4.	Diseño detallado de arquitectura <br>
-&emsp; 3.4.1.	Diseño y justificación de patrones - Responsable: Viviana <br>
+3.4.	Diseño y justificación de patrones - Responsable: Viviana <br>
 3.5.	Experimentación <br>
 &emsp; 3.5.1.	Diseño experimentos - Responsable: Tim <br>
 &emsp; 3.5.2.	Ejecución experimentos - Responsable: Viviana <br>
