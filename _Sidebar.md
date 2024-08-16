@@ -12,6 +12,10 @@
 - [Mapa de historias de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Mapa-de-historias-de-usuario)
 - [Backlog](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
 
+## Entendimiento del problema
+- [Objetivos de negocio](https://github.com/equipo-capibaras/documentacion/wiki/Objetivos-de-negocio)
+- [Restricciones de negocio y de tecnología](https://github.com/equipo-capibaras/documentacion/wiki/Restricciones)
+
 ## Alcance del proyecto
 - [EDT Tabular](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#tabular)
 - [EDT Árbol](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#%C3%A1rbol)
