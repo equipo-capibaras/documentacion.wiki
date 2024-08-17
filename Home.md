@@ -32,3 +32,6 @@
 
 ## Vistas de arquitectura
 - [Diagrama de contexto](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-contexto)
+- [Diagrama de clases](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-Clases)
+- [Diagrama de componentes](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-Componentes)
+- [Diagrama de despliegue](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-despliegue)
