@@ -1,2 +1,3 @@
 ## Versión 1 - Diagrama de dominio
-![Arquitectura ABCall - V1 - Dominio (4)](https://github.com/user-attachments/assets/0f4fc28c-b775-46e9-ac61-71045656b314)
+
+![Arquitectura ABCall - V1 - Dominio (5)](https://github.com/user-attachments/assets/9115253d-d727-4aaa-b0c1-e2a7b347c6b2)
