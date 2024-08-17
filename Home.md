@@ -29,3 +29,6 @@
 - [EDT Árbol](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#%C3%A1rbol)
 - [Estimación esfuerzos](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#estimaci%C3%B3n-esfuerzo-actividades)
 - [Selección de tecnologías](https://github.com/equipo-capibaras/documentacion/wiki/Tecnolog%C3%ADas-Seleccionadas)
+
+## Vistas de arquitectura
+- [Diagrama de contexto](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-contexto)
