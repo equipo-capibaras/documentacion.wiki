@@ -5,7 +5,7 @@
 | `python`     | Lenguaje      | Desarrollo de código backend                     |
 | `flask`      | Framework     | Desarrollo de aplicaciones backend               |
 | `firestore`  | Base de datos | Almacenamiento de datos en aplicaciones backend  |
-| `docker`     | Herramienta   | Contenerización de aplicaciones backend          |
+| `docker`     | Herramienta   | Containerización de aplicaciones backend          |
 | `typescript` | Lenguaje      | Desarrollo de código frontend en aplicación web  |
 | `angular`    | Framework     | Desarrollo de aplicación frontend aplicación web |
 | `kotlin`     | Lenguaje      | Desarrollo de aplicación móvil                   |
@@ -38,4 +38,5 @@
 | Tecnología       | Tipo              | Propósito                                           |
 |------------------|-------------------|-----------------------------------------------------|
 | `Google Cloud`   | Plataforma        | Despliegue de aplicaciones backend y aplicación web |
+| `Terraform`.     | Lenguaje          | Desarrollo de infraestructura como código           |
 | `Android API 26` | Sistema operativo | Despliegue de aplicación móvil                      |
