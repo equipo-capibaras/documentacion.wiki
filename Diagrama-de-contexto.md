@@ -1,2 +1,3 @@
 ## Versión 1 - Diagrama de Contexto
-![image](https://github.com/user-attachments/assets/67bd77a2-30fb-4d62-8514-e1820bfbfb85)
+
+![Arquitectura ABCall - V1 - Contexto](https://github.com/user-attachments/assets/e605aae6-7d49-4b49-9d5e-8d3ae76d1379)
