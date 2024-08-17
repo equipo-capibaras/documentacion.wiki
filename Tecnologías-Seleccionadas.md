@@ -30,7 +30,7 @@
 | `JUnit`    | Framework   | Pruebas unitarias en aplicación móvil       |
 | `compose`  | Framework   | Pruebas e2e en aplicación móvil             |
 | `TestBed`  | Framework   | Pruebas unitarias en aplicación web         |
-| `Karma`  | Framework   | Pruebas unitarias en aplicación web         |
+| `Karma`    | Herramienta   | Pruebas unitarias en aplicación web         |
 | `jasmine`  | Framework   | Pruebas unitarias en aplicación web         |
 | `cypress`  | Framework   | Pruebas e2e en aplicación web               |
 | `postman`  | Herramienta | Pruebas de API REST en aplicaciones backend |
