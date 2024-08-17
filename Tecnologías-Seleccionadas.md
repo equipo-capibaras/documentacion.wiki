@@ -21,7 +21,7 @@
 | `Microsoft OneDrive` | Plataforma | Almacenamiento de documentos y entregables       |
 | `GitHub Actions`     | Plataforma | Automatización de tareas de integración continua |
 | `GitHub Wiki`        | Plataforma | Documentación de proyecto                        |
-
+| `CircleCI`           | Plataforma | Automatización de tareas de integración continua |
 
 ## Pruebas
 | Tecnología | Tipo        | Propósito                                   |
