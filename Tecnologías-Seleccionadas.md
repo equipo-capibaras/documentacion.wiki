@@ -39,5 +39,5 @@
 | Tecnología       | Tipo              | Propósito                                           |
 |------------------|-------------------|-----------------------------------------------------|
 | `Google Cloud`   | Plataforma        | Despliegue de aplicaciones backend y aplicación web |
-| `Terraform`.     | Lenguaje          | Desarrollo de infraestructura como código           |
+| `Terraform`      | Lenguaje          | Desarrollo de infraestructura como código           |
 | `Android API 26` | Sistema operativo | Despliegue de aplicación móvil                      |
