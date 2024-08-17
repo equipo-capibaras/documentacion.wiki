@@ -1,1 +1,2 @@
-![Arquitectura ABCall - V1 - Componentes](https://github.com/user-attachments/assets/385c9c21-840c-451f-82a3-88bab7692d1b)
+## Versión 1 - Diagrama de componentes
+![Arquitectura ABCall - V1 - Componentes](https://github.com/user-attachments/assets/49e3f95b-e92e-4d5f-a37a-4c60370eab9c)
