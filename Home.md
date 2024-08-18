@@ -43,4 +43,4 @@
 - [Diagrama de despliegue](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-despliegue)
 
 ## Estrategia de pruebas
-- [Estrategia de pruebas]()
+- [Estrategia de pruebas](https://github.com/equipo-capibaras/documentacion/wiki/Estrategia-de-pruebas)
