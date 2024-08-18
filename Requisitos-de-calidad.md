@@ -74,3 +74,27 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **para** proteger la confidencialidad de los datos internos y evitar la divulgación de información sensible.  
 **Esto debe suceder** el 100% de las veces.
 
+## Integridad
+### Selección del plan
+**Como** administrador  
+**cuando** se modifique el plan seleccionado  
+**dado que** el sistema se encuentra en operación normal,  
+**quiero** que se registre quién ha realizado el cambio  
+**para** utilizarlo como evidencia si se niega haber realizado el cambio.  
+**Esto debe suceder** el 100% de las veces.
+
+### Actualización de datos personales
+**Como** usuario  
+**cuando** me registro en la plataforma ABCall  
+**dado que** el sistema se encuentra en operación normal,  
+**quiero** que solo yo pueda editar mis datos personales  
+**para** garantizar la validez de dicha información.  
+**Esto debe suceder** el 100% de las veces.
+
+### Escalar incidente
+**Como** agente de ABCall  
+**cuando** se escale un incidente  
+**dado que** el sistema se encuentra en operación normal,  
+**quiero** que se registre quién generó el escalamiento  
+**para** utilizarlo como evidencia si se niega haber hecho el escalamiento.  
+**Esto debe suceder** el 100% de las veces.  
