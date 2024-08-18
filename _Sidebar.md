@@ -33,3 +33,6 @@
 - [Diagrama de dominio](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-dominio)
 - [Diagrama de componentes](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-Componentes)
 - [Diagrama de despliegue](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-despliegue)
+
+## Estrategia de pruebas
+- [Estrategia de pruebas]()
