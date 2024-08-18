@@ -23,3 +23,20 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **quiero** que el informe sea generado y enviado al medio que especifiqué  
 **para** obtener la información que necesito de manera rápida y conveniente.  
 **Esto debe suceder** en menos de 2 segundos.
+
+### Consulta de indicador de importancia de cliente
+**Como** componente de RegistroTelefonico  
+**cuando** el usuario da su número de identificación  
+**dado que** el sistema opera normalmente,  
+**quiero** informar el agente de ABCall sobre la importancia del cliente  
+**para** que el agente pueda adaptar su atención y servicio de acuerdo al valor del cliente para la empresa.  
+**Esto debe suceder** en menos de 1.5 segundos.
+
+## Disponibilidad
+### Registro de un incidente  
+**Como** usuario de una empresa cliente  
+**cuando** reporto un incidente  
+**dado que** el sistema está en operación normal,  
+**quiero** que se registra el incidente  
+**para** obtener soporte.  
+**Esto debe suceder** el 99.9% de las veces.
