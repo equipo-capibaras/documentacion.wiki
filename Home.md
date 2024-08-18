@@ -34,7 +34,7 @@
 - [Estimación esfuerzos](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#estimaci%C3%B3n-esfuerzo-actividades)
 
 ## Arquitectura
-- [Visión de arquitectura]()
+- [Visión de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Visi%C3%B3n-de-arquitectura)
 
 ### Vistas de arquitectura
 - [Diagrama de contexto](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-contexto)
