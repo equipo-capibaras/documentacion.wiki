@@ -4,6 +4,7 @@
 | `git`        | Herramienta   | Control de versiones                             |
 | `python`     | Lenguaje      | Desarrollo de código backend                     |
 | `flask`      | Framework     | Desarrollo de aplicaciones backend               |
+| `quart`      | Framework     | Desarrollo de aplicaciones backend               |
 | `firestore`  | Base de datos | Almacenamiento de datos en aplicaciones backend  |
 | `docker`     | Herramienta   | Containerización de aplicaciones backend         |
 | `typescript` | Lenguaje      | Desarrollo de código frontend en aplicación web  |
