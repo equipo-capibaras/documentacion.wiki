@@ -20,15 +20,16 @@
 - [Mapa de historias de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Mapa-de-historias-de-usuario)
 - [Backlog](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
 
-## Entendimiento del problema
+## Hoja de trabajo
 - [Objetivos de negocio](https://github.com/equipo-capibaras/documentacion/wiki/Objetivos-de-negocio)
 - [Restricciones de negocio y de tecnología](https://github.com/equipo-capibaras/documentacion/wiki/Restricciones)
+- [Selección de tecnologías](https://github.com/equipo-capibaras/documentacion/wiki/Tecnolog%C3%ADas-Seleccionadas)
+- [Backlog de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
 
 ## Alcance del proyecto
 - [EDT Tabular](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#tabular)
 - [EDT Árbol](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#%C3%A1rbol)
 - [Estimación esfuerzos](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#estimaci%C3%B3n-esfuerzo-actividades)
-- [Selección de tecnologías](https://github.com/equipo-capibaras/documentacion/wiki/Tecnolog%C3%ADas-Seleccionadas)
 
 ## Vistas de arquitectura
 - [Diagrama de contexto](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-contexto)
