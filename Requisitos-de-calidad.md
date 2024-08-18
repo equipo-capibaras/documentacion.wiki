@@ -97,4 +97,21 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **dado que** el sistema se encuentra en operación normal,  
 **quiero** que se registre quién generó el escalamiento  
 **para** utilizarlo como evidencia si se niega haber hecho el escalamiento.  
-**Esto debe suceder** el 100% de las veces.  
+**Esto debe suceder** el 100% de las veces.
+
+## Facilidad de modificación
+### Actualización del modelo de IA generativa
+**Como** desarrollador  
+**cuando** se requiere actualizar a un nuevo modelo de IA generativa  
+**dado que** el sistema se encuentra en un ambiente de desarrollo,  
+**quiero** realizar los cambios necesarios y probar el nuevo componente  
+**para** mejorar las capacidades del modelo y ofrecer una mejor experiencia a los usuarios.  
+**Esto debe suceder** sin afectar más que tres componentes.
+
+### Modificar el informe
+**Como** desarrollador  
+**cuando** se requiere actualizar a un nuevo modelo de IA generativa  
+**dado que** el sistema se encuentra en un ambiente de desarrollo,  
+**quiero** realizar los cambios necesarios y probar el nuevo componente  
+**para** mejorar las capacidades del modelo y ofrecer una mejor experiencia a los usuarios.  
+**Esto debe suceder** sin afectar más que tres componentes.
