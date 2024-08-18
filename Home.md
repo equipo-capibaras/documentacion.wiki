@@ -33,7 +33,10 @@
 - [EDT Árbol](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#%C3%A1rbol)
 - [Estimación esfuerzos](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#estimaci%C3%B3n-esfuerzo-actividades)
 
-## Vistas de arquitectura
+## Arquitectura
+- [Visión de arquitectura]()
+
+### Vistas de arquitectura
 - [Diagrama de contexto](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-contexto)
 - [Diagrama de dominio](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-dominio)
 - [Diagrama de componentes](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-Componentes)
