@@ -1,3 +1,12 @@
+Los requisitos de calidad se definen como historias de arquitectura con el formato:
+
+**Como** \<Fuente>  
+**cuando** \<Estimulo>  
+**dado que** \<Ambiente>,  
+**quiero** \<Descripción funcional>  
+**para** \<Respuesta>.  
+**Esto debe suceder** \<Medida de la respuesta>.
+
 ## Latencia
 ### Acceso a la factura
 **Como** administrador del cliente,  
