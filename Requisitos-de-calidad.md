@@ -40,3 +40,19 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **quiero** que se registra el incidente  
 **para** obtener soporte.  
 **Esto debe suceder** el 99.9% de las veces.
+
+### Generación de factura
+**Como** administrador de una empresa cliente  
+**cuando** se detecta un error en la generación de factura  
+**dado que** el sistema está en operación normal,  
+**quiero** que el componente de facturación se recupere  
+**para** poder acceder a las detallas de la factura y realizar los pagos.  
+**Esto debe suceder** en 2 minutos.
+
+### Registro de incidentes por aplicación web
+**Como** usuario de una empresa cliente  
+**cuando** se produce un error al reportar un incidente por la aplicación web  
+**dado que** el sistema está en operación normal,  
+**quiero** que se detecte el error  
+**para** saber que el incidente no haya sido registrado correctamente.  
+**Esto debe suceder** el 99% de las veces.
