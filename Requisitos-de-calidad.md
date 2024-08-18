@@ -65,3 +65,12 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **quiero** que solo los empleados autorizados de mi empresa pueden consultar los incidentes  
 **para** conservar su confidencialidad.  
 **Esto debe suceder** el 100% de las veces.
+
+### Información compartida de incidentes
+**Como** agente de ABCall  
+**cuando** un usuario de una empresa cliente consulta el estado de incidente  
+**dado que** el sistema opera normalmente,  
+**quiero** que el usuario pueda ver únicamente la información digirida para él y no información interna de ABCall o de la empresa cliente  
+**para** proteger la confidencialidad de los datos internos y evitar la divulgación de información sensible.  
+**Esto debe suceder** el 100% de las veces.
+
