@@ -23,6 +23,7 @@
 ## Hoja de trabajo
 - [Objetivos de negocio](https://github.com/equipo-capibaras/documentacion/wiki/Objetivos-de-negocio)
 - [Restricciones de negocio y de tecnología](https://github.com/equipo-capibaras/documentacion/wiki/Restricciones)
+- [Requisitos de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Requisitos-de-calidad)
 - [Selección de tecnologías](https://github.com/equipo-capibaras/documentacion/wiki/Tecnolog%C3%ADas-Seleccionadas)
 - [Backlog de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
 
