@@ -3,8 +3,8 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Como** \<Fuente>  
 **cuando** \<Estimulo>  
 **dado que** \<Ambiente>,  
-**quiero** \<Descripción funcional>  
-**para** \<Respuesta>.  
+**quiero** \<Respuesta>  
+**para** \<Beneficio>.  
 **Esto debe suceder** \<Medida de la respuesta>.
 
 ## Latencia
