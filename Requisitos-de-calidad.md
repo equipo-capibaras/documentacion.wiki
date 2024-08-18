@@ -132,3 +132,20 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **quiero** ver el detalle del incidente   
 **para** mantenerme informado sobre el progreso de la resolución.  
 **Esto debe suceder** en menos de 5 segundos pasando de 100 consultas por minuto a 1000 consultas por minuto por hasta 1 hora.
+
+## Facilidad de integración
+### Nuevo sistema de procesamiento de correos
+**Como** desarrollador  
+**cuando** se requiere integrar un nuevo sistema de procesamiento de correos  
+**dado que** el sistema se encuentra en un ambiente de desarrollo,  
+**quiero** realizar las modificaciones necesarias, probar y desplegar el sistema modificado  
+**para** garantizar una integración fluida y la continuidad del servicio.  
+**Esto debe suceder** sin afectar más que cuatro componentes.
+
+### Actualización del sistema de gestión de llamadas
+**Como** desarrollador  
+**cuando** se requiere actualizar la integración con el sistema de gestión de llamadas a una nueva versión de este  
+**dado que** el sistema se encuentra en un ambiente de desarrollo,  
+**quiero** realizar las modificaciones necesarias, probar y desplegar el sistema modificado  
+**para** poder responder rápidamente a cambios externos y garantizar la continuidad del servicio.  
+**Esto debe suceder** en máximo 8 horas-personas.
