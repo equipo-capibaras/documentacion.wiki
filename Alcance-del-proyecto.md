@@ -39,8 +39,7 @@ Para la EDT se tienen en cuenta solo los entregables del proyecto final 1, más 
 5.2.	Asistencia a sesión sincrónica - Responsable: N/A <br>
 
 ## Árbol
-![Proyecto final 1 - EDT (1)](https://github.com/user-attachments/assets/4a70d604-7974-4f84-b72b-6b50ab884572)
-
+[![EDT](https://github.com/user-attachments/assets/4a70d604-7974-4f84-b72b-6b50ab884572)](https://github.com/user-attachments/assets/4a70d604-7974-4f84-b72b-6b50ab884572]
 
 # Estimación esfuerzo actividades
 
