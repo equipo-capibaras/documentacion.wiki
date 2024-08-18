@@ -129,6 +129,6 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Como** usuario de una empresa cliente  
 **cuando** intento consultar el estado de un incidente  
 **dado que** el sistema opera con carga máxima,  
-**quiero** ver el detalle del incidente. 
+**quiero** ver el detalle del incidente   
 **para** mantenerme informado sobre el progreso de la resolución.  
 **Esto debe suceder** en menos de 5 segundos pasando de 100 consultas por minuto a 1000 consultas por minuto por hasta 1 hora.
