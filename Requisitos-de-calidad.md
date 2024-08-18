@@ -56,3 +56,12 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **quiero** que se detecte el error  
 **para** saber que el incidente no haya sido registrado correctamente.  
 **Esto debe suceder** el 99% de las veces.
+
+## Confidencialidad
+### Incidentes
+**Como** administrador del cliente  
+**cuando** se registran incidentes  
+**dado que** el sistema se encuentra en operación normal,  
+**quiero** que solo los empleados autorizados de mi empresa pueden consultar los incidentes  
+**para** conservar su confidencialidad.  
+**Esto debe suceder** el 100% de las veces.
