@@ -2,7 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/dc4768c8-bcea-4c42-89a6-94c5ce07b774)
 
-* PF-17 (A,A)
+* PF-17 (A,A) [Latencia: Acceso a la factura](https://miso-master.atlassian.net/jira/software/c/projects/PF/boards/4/backlog?epics=visible&selectedIssue=PF-17)
 * PF-23 (A,M)
 * PF-27 (A,B)
 * PF-31 (M,M)
