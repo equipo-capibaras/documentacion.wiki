@@ -37,9 +37,21 @@
 ## Estrategia de pruebas
 - [Estrategia de pruebas](https://github.com/equipo-capibaras/documentacion/wiki/Estrategia-de-pruebas)
 
+
 ## Velocidad del equipo
 - [Velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo)
 
-## Priorización
+## Mapa Historias de usuario
+- [Historias de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Mapa-Historias-de-usuario)
+
+
+#### Priorización
 - [Priorización Historias de Usuario](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-historias-de-usuario)
 - [Priorización Arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-arquitectura)
+
+#### Historias de usuario por velocidad del equipo por Sprint
+- [Historias de usuario](https://miso-master.atlassian.net/jira/software/c/projects/PF/boards/4/backlog?epics=visible&issueParent=10175%2C10170%2C10172%2C10173%2C10174&issueType=10011&selectedIssue=PF-61)​
+
+
+
+
