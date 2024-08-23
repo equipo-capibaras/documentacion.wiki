@@ -1,4 +1,20 @@
-# Priorización
+# Priorización Historias de Usuario
+
+Para la priorización de las historias de usuario, primero se completó el mapa de historias de usuario presentado en entregas anteriores. Una vez establecidas todas las historias del proyecto, se seleccionó como base la historia de usuario "Editar usuario", debido a que involucra tareas tanto de backend como de frontend, y por supuesto, de pruebas.
+
+(Imagen de mapa de historias de usuario)
+
+Con la historia de usuario base definida, el equipo procedió a estimar el esfuerzo requerido para cada historia de usuario y posteriormente, se planificaron las historias de usuario que formarían parte de cada uno de los tres sprints, basándose en la [velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo) calculada en puntos disponibles por sprint.
+
+(Imagen de mapa de historias de usuario por sprint)
+
+Las historias de usuario marcadas en verde corresponden a los requisitos mínimos solicitados, mientras que las restantes son funcionalidades adicionales que se incluirán en el MVP.
+
+
+En el [backlog](https://miso-master.atlassian.net/jira/software/c/projects/PF/boards/4/backlog?epics=visible), la priorización por sprint se ve reflejada de la siguiente manera: las historias de usuario con prioridad "Highest" están asignadas al Sprint 1, las de prioridad "High" al Sprint 2, y las de prioridad "Medium" al Sprint 3.
+
+
+# Priorización Arquitectura
 
 Para la priorización de cada requisito de calidad se tuvo en cuenta 2 aspectos:
 1. Importancia del requisito para el cliente
