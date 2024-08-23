@@ -40,5 +40,6 @@
 ## Velocidad del equipo
 - [Velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo)
 
-## Priorización Atributos de calidad
-- [Priorización](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n-Atributos-de-calidad)
+## Priorización
+- [Priorización Historias de Usuario](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-historias-de-usuario)
+- [Priorización Arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-arquitectura)
