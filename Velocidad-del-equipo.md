@@ -5,10 +5,19 @@
 
 ## Velocidad Equipo - Sprint 1 y 2
 
+- Velocidad de cada sprint: 17 puntos.
+- Velocidad por semana: 8.5 puntos.
+
 ![image](https://github.com/user-attachments/assets/47a4709b-db11-4c79-b2ca-a6b11675b4ed)
 
 
 ## Velocidad Equipo - Sprint 3
+
+Se decidió sacar aparte la velocidad del Sprint 3, pues considerando que es el último Sprint de desarrollo, hay actividades que no toca realizar en este caso, como los "Refinamientos".
+
+- Velocidad del sprint: 28 puntos.
+- Velocidad por semana: 9.3 puntos.
+
 
 ![image](https://github.com/user-attachments/assets/20055253-c72b-468e-a8c2-4855c24eafac)
 
