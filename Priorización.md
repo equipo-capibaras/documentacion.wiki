@@ -27,7 +27,7 @@ Teniendo en cuenta eso, se hizo la priorización utilizando estos dos aspectos c
 * PF-17 (A,A)  [Latencia: Acceso a la factura](https://miso-master.atlassian.net/browse/PF-17)
 * PF-23 (A,M)  [Confidencialidad: Incidentes](https://miso-master.atlassian.net/browse/PF-23)
 * PF-27 (A,B)  [Integridad: Modificar incidente](https://miso-master.atlassian.net/browse/PF-27)
-* PF-31 (M,M)  [Escalabilidad: Consultación de estado](https://miso-master.atlassian.net/browse/PF-31)
+* PF-31 (M,M)  [Escalabilidad: Consulta de estado](https://miso-master.atlassian.net/browse/PF-31)
 * PF-24 (M,M)  [Confidencialidad: Información compartida de incidentes](https://miso-master.atlassian.net/browse/PF-24)
 * PF-25 (M,B)  [Integridad: Selección del plan](https://miso-master.atlassian.net/browse/PF-25)
 * PF-20 (M,B)  [Disponibilidad: Registro de un incidente](https://miso-master.atlassian.net/browse/PF-20)
