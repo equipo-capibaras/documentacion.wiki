@@ -11,7 +11,7 @@ Con la historia de usuario base definida, el equipo procedió a estimar el esfue
 Las historias de usuario marcadas en verde corresponden a los requisitos mínimos solicitados, mientras que las restantes son funcionalidades adicionales que se incluirán en el MVP.
 
 
-En el [backlog](https://miso-master.atlassian.net/jira/software/c/projects/PF/boards/4/backlog?epics=visible), la priorización por sprint se ve reflejada claramente por tableros, se creó uno por cada Sprint.
+En el [backlog](https://miso-master.atlassian.net/jira/software/c/projects/PF/boards/4/backlog?epics=visible), la priorización por sprint se ve reflejada claramente por tableros que se crearon por cada uno.
 
 
 # Priorización Arquitectura
