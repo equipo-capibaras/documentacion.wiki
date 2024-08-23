@@ -45,6 +45,10 @@
 ## Estrategia de pruebas
 - [Estrategia de pruebas](https://github.com/equipo-capibaras/documentacion/wiki/Estrategia-de-pruebas)
 
+
+## Mapa Historias de usuario
+![image](https://github.com/user-attachments/assets/360f3e4f-7914-4c03-aeac-3ee577317c14)
+
 ## Velocidad del equipo
 - [Velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo)
 
@@ -54,3 +58,6 @@
 
 ## Historias de usuario por velocidad del equipo por Sprint
 - [Historias de usuario](https://miso-master.atlassian.net/jira/software/c/projects/PF/boards/4/backlog?epics=visible&issueParent=10175%2C10170%2C10172%2C10173%2C10174&issueType=10011&selectedIssue=PF-61)​
+
+
+
