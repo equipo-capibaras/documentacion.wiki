@@ -49,7 +49,7 @@
 - [Velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo)
 
 ## Mapa Historias de usuario
-- [Historias de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Mapa-Historias-de-usuario)
+- [Mapa Historias de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Mapa-Historias-de-usuario)
 
 
 #### Priorización
