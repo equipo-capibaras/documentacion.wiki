@@ -49,11 +49,8 @@
 - [Velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo)
 
 ## Mapa Historias de usuario
-#### Historias de usuario
-- ![image](https://github.com/user-attachments/assets/360f3e4f-7914-4c03-aeac-3ee577317c14)
+- [Historias de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Mapa-Historias-de-usuario)
 
-#### Historias de usuario Priorizadas
-- ![image](https://github.com/user-attachments/assets/db175a13-0fbe-4782-b0e0-47495668a8f5)
 
 #### Priorización
 - [Priorización Historias de Usuario](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-historias-de-usuario)
