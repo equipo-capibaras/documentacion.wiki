@@ -28,7 +28,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** el 99.9% de las veces.
 
 ### [PF-21: Registro de incidentes por aplicación web](https://miso-master.atlassian.net/browse/PF-21)
-**Como** usuario de una empresa cliente  
+**Como** agente de ABCall  
 **cuando** se produce un error al reportar un incidente por la aplicación web  
 **dado que** el sistema está en operación normal,  
 **quiero** que se detecte el error  
