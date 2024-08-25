@@ -151,7 +151,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** en menos de 5 segundos hasta 500 registros por minuto.
 
 ## Facilidad de integración
-### Actualización del sistema de gestión de llamadas
+### [PF-33: Actualización del sistema de gestión de llamadas](https://miso-master.atlassian.net/browse/PF-33)
 **Como** desarrollador  
 **cuando** se requiere actualizar la integración con el sistema de gestión de llamadas a una nueva versión de este  
 **dado que** el sistema se encuentra en un ambiente de desarrollo,  
