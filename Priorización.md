@@ -29,7 +29,7 @@ Teniendo en cuenta eso, se hizo la priorización utilizando estos dos aspectos c
 * PF-24 (M,M)  [Confidencialidad: Información compartida de incidentes](https://miso-master.atlassian.net/browse/PF-24)
 * PF-25 (M,B)  [Integridad: Selección del plan](https://miso-master.atlassian.net/browse/PF-25)
 * PF-20 (M,B)  [Disponibilidad: Registro de un incidente](https://miso-master.atlassian.net/browse/PF-20)
-* PF-21 (B,A)  [Disponibilidad: Registro de incidentes por aplicación web](https://miso-master.atlassian.net/browse/PF-21)
+* PF-21 (B,A)  [Disponibilidad: Consulta de estado](https://miso-master.atlassian.net/browse/PF-21)
 * PF-32 (B,M)  [Facilidad de integración: Nuevo sistema de procesamiento de correos](https://miso-master.atlassian.net/browse/PF-32)
 * PF-28 (B,M)  [Facilidad de modificación: Actualización del modelo de IA generativa](https://miso-master.atlassian.net/browse/PF-28)
 
