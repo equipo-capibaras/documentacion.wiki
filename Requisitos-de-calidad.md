@@ -79,14 +79,6 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** sin afectar más que tres componentes.
 
 ## Escalabilidad
-### Registro de incidentes por teléfono
-**Como** usuario de una empresa cliente  
-**cuando** intento reportar un incidente por teléfono  
-**dado que** el sistema opera con carga máxima con respecto a los registros de incidentes,  
-**quiero** que se registre mi incidente  
-**para** poder obtener soporte y una solución a mi problema.  
-**Esto debe suceder** en menos de 5 segundos hasta 500 registros por minuto.
-
 ### Consultación de estado
 **Como** usuario de una empresa cliente  
 **cuando** intento consultar el estado de un incidente  
@@ -156,3 +148,12 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **quiero** realizar los cambios necesarios y probar el nuevo componente  
 **para** mejorar las capacidades del modelo y ofrecer una mejor experiencia a los usuarios.  
 **Esto debe suceder** sin afectar más que tres componentes.
+
+## Escalabilidad
+### Registro de incidentes por teléfono
+**Como** usuario de una empresa cliente  
+**cuando** intento reportar un incidente por teléfono  
+**dado que** el sistema opera con carga máxima con respecto a los registros de incidentes,  
+**quiero** que se registre mi incidente  
+**para** poder obtener soporte y una solución a mi problema.  
+**Esto debe suceder** en menos de 5 segundos hasta 500 registros por minuto.
