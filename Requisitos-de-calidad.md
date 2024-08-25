@@ -79,7 +79,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** sin afectar más que tres componentes.
 
 ## Escalabilidad
-### Consultación de estado
+### [PF-31: Consultación de estado](https://miso-master.atlassian.net/browse/PF-31)
 **Como** usuario de una empresa cliente  
 **cuando** intento consultar el estado de un incidente  
 **dado que** el sistema opera con carga máxima,  
@@ -88,7 +88,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** en menos de 5 segundos pasando de 100 consultas por minuto a 1000 consultas por minuto por hasta 1 hora.
 
 ## Facilidad de integración
-### Nuevo sistema de procesamiento de correos
+### [PF-32: Nuevo sistema de procesamiento de correos](https://miso-master.atlassian.net/browse/PF-32)
 **Como** desarrollador  
 **cuando** se requiere integrar un nuevo sistema de procesamiento de correos  
 **dado que** el sistema se encuentra en un ambiente de desarrollo,  
