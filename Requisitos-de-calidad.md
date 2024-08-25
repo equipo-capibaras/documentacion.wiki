@@ -61,14 +61,6 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **para** utilizarlo como evidencia si se niega haber realizado el cambio.  
 **Esto debe suceder** el 100% de las veces.
 
-### Actualización de datos personales
-**Como** usuario  
-**cuando** me registro en la plataforma ABCall  
-**dado que** el sistema se encuentra en operación normal,  
-**quiero** que solo yo pueda editar mis datos personales  
-**para** garantizar la validez de dicha información.  
-**Esto debe suceder** el 100% de las veces.
-
 ### Escalar incidente
 **Como** agente de ABCall  
 **cuando** se escale un incidente  
@@ -154,3 +146,12 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **quiero** que el componente de facturación se recupere  
 **para** poder acceder a las detallas de la factura y realizar los pagos.  
 **Esto debe suceder** en 2 minutos.
+
+## Integridad
+### Actualización de datos personales
+**Como** usuario  
+**cuando** me registro en la plataforma ABCall  
+**dado que** el sistema se encuentra en operación normal,  
+**quiero** que solo yo pueda editar mis datos personales  
+**para** garantizar la validez de dicha información.  
+**Esto debe suceder** el 100% de las veces.
