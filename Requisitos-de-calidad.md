@@ -10,7 +10,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 # Dentro de alcance de proyecto final
 
 ## Latencia
-### Acceso a la factura
+### [PF-17: Acceso a la factura](https://miso-master.atlassian.net/browse/PF-17)
 **Como** administrador del cliente,  
 **cuando** solicito acceso a mi factura  
 **dado que** el sistema opera normalmente,  
