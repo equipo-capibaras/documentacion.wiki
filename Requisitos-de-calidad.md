@@ -7,6 +7,8 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **para** \<Beneficio>.  
 **Esto debe suceder** \<Medida de la respuesta>.
 
+# Dentro de alcance de proyecto final
+
 ## Latencia
 ### Acceso a la factura
 **Como** administrador del cliente,  
@@ -15,22 +17,6 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **quiero** ver el detalle de mi factura  
 **para** tener una visión clara de mis gastos.  
 **Esto debe suceder** en menos de 2 segundos.
-
-### Generación de informe
-**Como** empleado de analítica de una empresa cliente  
-**cuando** solicito el envío de un informe consolidado  
-**dado que** el sistema opera normalmente,  
-**quiero** que el informe sea generado y enviado al medio que especifiqué  
-**para** obtener la información que necesito de manera rápida y conveniente.  
-**Esto debe suceder** en menos de 2 segundos.
-
-### Consulta de indicador de importancia de cliente
-**Como** componente de RegistroTelefonico  
-**cuando** el usuario da su número de identificación  
-**dado que** el sistema opera normalmente,  
-**quiero** informar el agente de ABCall sobre la importancia del cliente  
-**para** que el agente pueda adaptar su atención y servicio de acuerdo al valor del cliente para la empresa.  
-**Esto debe suceder** en menos de 1.5 segundos.
 
 ## Disponibilidad
 ### Registro de un incidente  
@@ -149,3 +135,21 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **quiero** realizar las modificaciones necesarias, probar y desplegar el sistema modificado  
 **para** poder responder rápidamente a cambios externos y garantizar la continuidad del servicio.  
 **Esto debe suceder** en máximo 8 horas-personas.
+
+# Fuera del alcance del proyecto final
+## Latencia
+### Generación de informe
+**Como** empleado de analítica de una empresa cliente  
+**cuando** solicito el envío de un informe consolidado  
+**dado que** el sistema opera normalmente,  
+**quiero** que el informe sea generado y enviado al medio que especifiqué  
+**para** obtener la información que necesito de manera rápida y conveniente.  
+**Esto debe suceder** en menos de 2 segundos.
+
+### Consulta de indicador de importancia de cliente
+**Como** componente de RegistroTelefonico  
+**cuando** el usuario da su número de identificación  
+**dado que** el sistema opera normalmente,  
+**quiero** informar el agente de ABCall sobre la importancia del cliente  
+**para** que el agente pueda adaptar su atención y servicio de acuerdo al valor del cliente para la empresa.  
+**Esto debe suceder** en menos de 1.5 segundos.
