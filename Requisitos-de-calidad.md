@@ -36,7 +36,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** el 99% de las veces.
 
 ## Confidencialidad
-### Incidentes
+### [PF-23: Incidentes](https://miso-master.atlassian.net/browse/PF-23)
 **Como** administrador del cliente  
 **cuando** se registran incidentes  
 **dado que** el sistema se encuentra en operación normal,  
