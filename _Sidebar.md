@@ -13,13 +13,6 @@
 - [Backlog](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
 - [Backlog de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
 
-## Hoja de trabajo
-- [Objetivos de negocio](https://github.com/equipo-capibaras/documentacion/wiki/Objetivos-de-negocio)
-- [Restricciones de negocio y de tecnología](https://github.com/equipo-capibaras/documentacion/wiki/Restricciones)
-- [Requisitos de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Requisitos-de-calidad)
-- [Selección de tecnologías](https://github.com/equipo-capibaras/documentacion/wiki/Tecnolog%C3%ADas-Seleccionadas)
-- [Backlog de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
-
 ## Alcance del proyecto
 - [EDT Tabular](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#tabular)
 - [EDT Árbol](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#%C3%A1rbol)
@@ -27,6 +20,8 @@
 
 ## Arquitectura
 - [Visión de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Visi%C3%B3n-de-arquitectura)
+- [Escenarios de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Requisitos-de-calidad)
+- [Priorización de escenarios de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-arquitectura)
 
 ### Vistas de arquitectura
 - [Diagrama de contexto](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-contexto)
@@ -37,21 +32,15 @@
 ## Estrategia de pruebas
 - [Estrategia de pruebas](https://github.com/equipo-capibaras/documentacion/wiki/Estrategia-de-pruebas)
 
-
-## Velocidad del equipo
-- [Velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo)
-
-## Mapa Historias de usuario
+## Historias de usuario
 - [Mapa Historias de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Mapa-Historias-de-usuario)
-
-
-#### Priorización
+- [Historias de usuario](https://miso-master.atlassian.net/jira/software/c/projects/PF/boards/4/backlog?epics=visible)
+- [Velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo)
 - [Priorización Historias de Usuario](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-historias-de-usuario)
-- [Priorización Arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-arquitectura)
 
-#### Historias de usuario por velocidad del equipo por Sprint
-- [Jira Historias de usuario](https://miso-master.atlassian.net/jira/software/c/projects/PF/boards/4/backlog?epics=visible&issueParent=10175%2C10170%2C10172%2C10173%2C10174&issueType=10011&selectedIssue=PF-61)​
-
-
-
-
+## Hoja de trabajo
+- [Objetivos de negocio](https://github.com/equipo-capibaras/documentacion/wiki/Objetivos-de-negocio)
+- [Restricciones de negocio y de tecnología](https://github.com/equipo-capibaras/documentacion/wiki/Restricciones)
+- [Requisitos de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Requisitos-de-calidad)
+- [Selección de tecnologías](https://github.com/equipo-capibaras/documentacion/wiki/Tecnolog%C3%ADas-Seleccionadas)
+- [Backlog de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
