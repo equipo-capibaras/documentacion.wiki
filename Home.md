@@ -35,6 +35,7 @@
 
 ## Arquitectura
 - [Visión de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Visi%C3%B3n-de-arquitectura)
+- [Priorización escenarios de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-arquitectura)
 
 ### Vistas de arquitectura
 - [Diagrama de contexto](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-contexto)
@@ -46,14 +47,14 @@
 - [Estrategia de pruebas](https://github.com/equipo-capibaras/documentacion/wiki/Estrategia-de-pruebas)
 
 ## Velocidad del equipo
-- [Velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo)
+
 
 ## Historias de usuario
 - [Mapa Historias de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Mapa-Historias-de-usuario)
 
-### Priorización
+- [Velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo)
 - [Priorización Historias de Usuario](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-historias-de-usuario)
-- [Priorización Arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-arquitectura)
+
 
 
 
