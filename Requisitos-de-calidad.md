@@ -7,7 +7,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **para** \<Beneficio>.  
 **Esto debe suceder** \<Medida de la respuesta>.
 
-# Dentro de alcance de proyecto final
+# Dentro del alcance del proyecto final
 
 ## Latencia
 ### [PF-17: Acceso a la factura](https://miso-master.atlassian.net/browse/PF-17)
