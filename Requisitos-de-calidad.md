@@ -27,14 +27,6 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **para** obtener soporte.  
 **Esto debe suceder** el 99.9% de las veces.
 
-### Generación de factura
-**Como** administrador de una empresa cliente  
-**cuando** se detecta un error en la generación de factura  
-**dado que** el sistema está en operación normal,  
-**quiero** que el componente de facturación se recupere  
-**para** poder acceder a las detallas de la factura y realizar los pagos.  
-**Esto debe suceder** en 2 minutos.
-
 ### Registro de incidentes por aplicación web
 **Como** usuario de una empresa cliente  
 **cuando** se produce un error al reportar un incidente por la aplicación web  
@@ -153,3 +145,12 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **quiero** informar el agente de ABCall sobre la importancia del cliente  
 **para** que el agente pueda adaptar su atención y servicio de acuerdo al valor del cliente para la empresa.  
 **Esto debe suceder** en menos de 1.5 segundos.
+
+## Disponibilidad
+### Generación de factura
+**Como** administrador de una empresa cliente  
+**cuando** se detecta un error en la generación de factura  
+**dado que** el sistema está en operación normal,  
+**quiero** que el componente de facturación se recupere  
+**para** poder acceder a las detallas de la factura y realizar los pagos.  
+**Esto debe suceder** en 2 minutos.
