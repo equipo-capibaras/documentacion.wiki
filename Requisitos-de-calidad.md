@@ -115,7 +115,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** en menos de 1.5 segundos.
 
 ## Disponibilidad
-### Generación de factura
+### [PF-22: Generación de factura](https://miso-master.atlassian.net/browse/PF-22)
 **Como** administrador de una empresa cliente  
 **cuando** se detecta un error en la generación de factura  
 **dado que** el sistema está en operación normal,  
@@ -142,7 +142,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** sin afectar más que tres componentes.
 
 ## Escalabilidad
-### [PF-22: Registro de incidentes por teléfono](https://miso-master.atlassian.net/browse/PF-22)
+### [PF-30: Registro de incidentes por teléfono](https://miso-master.atlassian.net/browse/PF-30)
 **Como** usuario de una empresa cliente  
 **cuando** intento reportar un incidente por teléfono  
 **dado que** el sistema opera con carga máxima con respecto a los registros de incidentes,  
