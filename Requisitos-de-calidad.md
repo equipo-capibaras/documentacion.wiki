@@ -124,7 +124,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** en 2 minutos.
 
 ## Integridad
-### Actualización de datos personales
+### [PF-26: Actualización de datos personales](https://miso-master.atlassian.net/browse/PF-26)
 **Como** usuario  
 **cuando** me registro en la plataforma ABCall  
 **dado que** el sistema se encuentra en operación normal,  
