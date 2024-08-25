@@ -70,7 +70,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** el 100% de las veces.
 
 ## Facilidad de modificación
-### Actualización del modelo de IA generativa
+### [PF-28: Actualización del modelo de IA generativa](https://miso-master.atlassian.net/browse/PF-28)
 **Como** desarrollador  
 **cuando** se requiere actualizar a un nuevo modelo de IA generativa  
 **dado que** el sistema se encuentra en un ambiente de desarrollo,  
