@@ -28,12 +28,12 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** el 99.9% de las veces.
 
 ### Consulta de estado
-Como componente monitor
-cuando el componente GestiónIncidentes no responde
-dado que el sistema está en operación normal,
-quiero que el componente se recupere
-para garantizar una resolución rápida de los incidentes.
-Esto debe suceder en 1 minuto.
+**Como** componente monitor  
+**cuando** el componente GestiónIncidentes no responde  
+**dado que** el sistema está en operación normal,  
+**quiero** que el componente se recupere  
+**para** garantizar una resolución rápida de los incidentes.  
+**Esto debe suceder** en 1 minuto.
 
 ### [PF-21: Registro de incidentes por aplicación web](https://miso-master.atlassian.net/browse/PF-21)
 **Como** agente de ABCall  
