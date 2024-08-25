@@ -133,7 +133,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** el 100% de las veces.
 
 ## Facilidad de modificación
-### Modificar el informe
+### [PF-29: Modificar el informe](https://miso-master.atlassian.net/browse/PF-29)
 **Como** desarrollador  
 **cuando** se requiere actualizar a un nuevo modelo de IA generativa  
 **dado que** el sistema se encuentra en un ambiente de desarrollo,  
