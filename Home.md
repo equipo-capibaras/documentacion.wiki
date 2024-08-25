@@ -21,13 +21,6 @@
 - [Backlog](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
 - [Backlog de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
 
-## Hoja de trabajo
-- [Objetivos de negocio](https://github.com/equipo-capibaras/documentacion/wiki/Objetivos-de-negocio)
-- [Restricciones de negocio y de tecnología](https://github.com/equipo-capibaras/documentacion/wiki/Restricciones)
-- [Requisitos de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Requisitos-de-calidad)
-- [Selección de tecnologías](https://github.com/equipo-capibaras/documentacion/wiki/Tecnolog%C3%ADas-Seleccionadas)
-- [Backlog de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
-
 ## Alcance del proyecto
 - [EDT Tabular](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#tabular)
 - [EDT Árbol](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#%C3%A1rbol)
@@ -55,7 +48,12 @@
 - [Velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo)
 - [Priorización Historias de Usuario](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-historias-de-usuario)
 
-
+## Hoja de trabajo
+- [Objetivos de negocio](https://github.com/equipo-capibaras/documentacion/wiki/Objetivos-de-negocio)
+- [Restricciones de negocio y de tecnología](https://github.com/equipo-capibaras/documentacion/wiki/Restricciones)
+- [Requisitos de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Requisitos-de-calidad)
+- [Selección de tecnologías](https://github.com/equipo-capibaras/documentacion/wiki/Tecnolog%C3%ADas-Seleccionadas)
+- [Backlog de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
 
 
 
