@@ -96,14 +96,6 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **para** garantizar una integración fluida y la continuidad del servicio.  
 **Esto debe suceder** sin afectar más que cuatro componentes.
 
-### Actualización del sistema de gestión de llamadas
-**Como** desarrollador  
-**cuando** se requiere actualizar la integración con el sistema de gestión de llamadas a una nueva versión de este  
-**dado que** el sistema se encuentra en un ambiente de desarrollo,  
-**quiero** realizar las modificaciones necesarias, probar y desplegar el sistema modificado  
-**para** poder responder rápidamente a cambios externos y garantizar la continuidad del servicio.  
-**Esto debe suceder** en máximo 8 horas-personas.
-
 # Fuera del alcance del proyecto final
 ## Latencia
 ### Generación de informe
@@ -157,3 +149,12 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **quiero** que se registre mi incidente  
 **para** poder obtener soporte y una solución a mi problema.  
 **Esto debe suceder** en menos de 5 segundos hasta 500 registros por minuto.
+
+## Facilidad de integración
+### Actualización del sistema de gestión de llamadas
+**Como** desarrollador  
+**cuando** se requiere actualizar la integración con el sistema de gestión de llamadas a una nueva versión de este  
+**dado que** el sistema se encuentra en un ambiente de desarrollo,  
+**quiero** realizar las modificaciones necesarias, probar y desplegar el sistema modificado  
+**para** poder responder rápidamente a cambios externos y garantizar la continuidad del servicio.  
+**Esto debe suceder** en máximo 8 horas-personas.
