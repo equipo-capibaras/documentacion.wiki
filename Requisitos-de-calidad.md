@@ -19,7 +19,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** en menos de 2 segundos.
 
 ## Disponibilidad
-### Registro de un incidente  
+### [PF-20: Registro de un incidente](https://miso-master.atlassian.net/browse/PF-20)
 **Como** usuario de una empresa cliente  
 **cuando** reporto un incidente  
 **dado que** el sistema está en operación normal,  
