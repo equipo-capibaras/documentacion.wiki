@@ -44,7 +44,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **para** conservar su confidencialidad.  
 **Esto debe suceder** el 100% de las veces.
 
-### Información compartida de incidentes
+### [PF-24: Información compartida de incidentes](https://miso-master.atlassian.net/browse/PF-24)
 **Como** agente de ABCall  
 **cuando** un usuario de una empresa cliente consulta el estado de incidente  
 **dado que** el sistema opera normalmente,  
