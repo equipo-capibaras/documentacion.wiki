@@ -53,7 +53,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** el 100% de las veces.
 
 ## Integridad
-### Selección del plan
+### [PF-25: Selección del plan](https://miso-master.atlassian.net/browse/PF-25)
 **Como** administrador  
 **cuando** se modifique el plan seleccionado  
 **dado que** el sistema se encuentra en operación normal,  
@@ -61,9 +61,9 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **para** utilizarlo como evidencia si se niega haber realizado el cambio.  
 **Esto debe suceder** el 100% de las veces.
 
-### Escalar incidente
+### [PF-27: Modificar incidente](https://miso-master.atlassian.net/browse/PF-27)
 **Como** agente de ABCall  
-**cuando** se escale un incidente  
+**cuando** se modifique el estado de un incidente  
 **dado que** el sistema se encuentra en operación normal,  
 **quiero** que se registre quién generó el escalamiento  
 **para** utilizarlo como evidencia si se niega haber hecho el escalamiento.  
