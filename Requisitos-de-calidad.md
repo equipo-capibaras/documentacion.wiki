@@ -20,12 +20,12 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 
 ## Disponibilidad
 ### [PF-20: Registro de un incidente](https://miso-master.atlassian.net/browse/PF-20)
-**Como** usuario de una empresa cliente  
-**cuando** reporto un incidente  
+**Como** componente RegistroAPI  
+**cuando** se produce un error al registrar un incidente  
 **dado que** el sistema está en operación normal,  
-**quiero** que se registra el incidente  
-**para** obtener soporte.  
-**Esto debe suceder** el 99.9% de las veces.
+**quiero** que se detecte el error  
+**para** asegurar que el incidente se registra correctamente.  
+**Esto debe suceder** el 99% de las veces.
 
 ### Consulta de estado
 **Como** componente monitor  
