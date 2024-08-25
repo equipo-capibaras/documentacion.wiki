@@ -27,21 +27,13 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **para** asegurar que el incidente se registra correctamente.  
 **Esto debe suceder** el 99% de las veces.
 
-### Consulta de estado
+### [PF-21: Consulta de estado](https://miso-master.atlassian.net/browse/PF-21)
 **Como** componente monitor  
-**cuando** el componente GestiónIncidentes no responde  
+**cuando** se detecte el componente GestiónIncidentes no responde  
 **dado que** el sistema está en operación normal,  
 **quiero** que el componente se recupere  
 **para** garantizar una resolución rápida de los incidentes.  
 **Esto debe suceder** en 1 minuto.
-
-### [PF-21: Registro de incidentes por aplicación web](https://miso-master.atlassian.net/browse/PF-21)
-**Como** agente de ABCall  
-**cuando** se produce un error al reportar un incidente por la aplicación web  
-**dado que** el sistema está en operación normal,  
-**quiero** que se detecte el error  
-**para** saber que el incidente no haya sido registrado correctamente.  
-**Esto debe suceder** el 99% de las veces.
 
 ## Confidencialidad
 ### [PF-23: Incidentes](https://miso-master.atlassian.net/browse/PF-23)
