@@ -24,7 +24,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **cuando** se produce un crash (error fatal) al registrar un incidente  
 **dado que** el sistema está en operación normal,  
 **quiero** que se detecte el error  
-**para** asegurar que el incidente se registra correctamente.  
+**para** poder iniciar rápidamente el proceso de recuperación.  
 **Esto debe suceder** el 99% de las veces.
 
 ### [PF-21: Consulta de estado](https://miso-master.atlassian.net/browse/PF-21)
