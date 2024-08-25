@@ -78,14 +78,6 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **para** mejorar las capacidades del modelo y ofrecer una mejor experiencia a los usuarios.  
 **Esto debe suceder** sin afectar más que tres componentes.
 
-### Modificar el informe
-**Como** desarrollador  
-**cuando** se requiere actualizar a un nuevo modelo de IA generativa  
-**dado que** el sistema se encuentra en un ambiente de desarrollo,  
-**quiero** realizar los cambios necesarios y probar el nuevo componente  
-**para** mejorar las capacidades del modelo y ofrecer una mejor experiencia a los usuarios.  
-**Esto debe suceder** sin afectar más que tres componentes.
-
 ## Escalabilidad
 ### Registro de incidentes por teléfono
 **Como** usuario de una empresa cliente  
@@ -155,3 +147,12 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **quiero** que solo yo pueda editar mis datos personales  
 **para** garantizar la validez de dicha información.  
 **Esto debe suceder** el 100% de las veces.
+
+## Facilidad de modificación
+### Modificar el informe
+**Como** desarrollador  
+**cuando** se requiere actualizar a un nuevo modelo de IA generativa  
+**dado que** el sistema se encuentra en un ambiente de desarrollo,  
+**quiero** realizar los cambios necesarios y probar el nuevo componente  
+**para** mejorar las capacidades del modelo y ofrecer una mejor experiencia a los usuarios.  
+**Esto debe suceder** sin afectar más que tres componentes.
