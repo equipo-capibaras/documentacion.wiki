@@ -79,7 +79,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** sin afectar más que tres componentes.
 
 ## Escalabilidad
-### [PF-31: Consultación de estado](https://miso-master.atlassian.net/browse/PF-31)
+### [PF-31: Consulta de estado](https://miso-master.atlassian.net/browse/PF-31)
 **Como** usuario de una empresa cliente  
 **cuando** intento consultar el estado de un incidente  
 **dado que** el sistema opera con carga máxima,  
