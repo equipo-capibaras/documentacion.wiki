@@ -25,7 +25,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **dado que** el sistema está en operación normal,  
 **quiero** que se detecte el error  
 **para** poder iniciar rápidamente el proceso de recuperación.  
-**Esto debe suceder** el 99% de las veces.
+**Esto debe suceder** el 99.9% de las veces.
 
 ### [PF-21: Consulta de estado](https://miso-master.atlassian.net/browse/PF-21)
 **Como** componente monitor  
