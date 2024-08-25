@@ -98,7 +98,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 
 # Fuera del alcance del proyecto final
 ## Latencia
-### Generación de informe
+### [PF-18: Generación de informe](https://miso-master.atlassian.net/browse/PF-18)
 **Como** empleado de analítica de una empresa cliente  
 **cuando** solicito el envío de un informe consolidado  
 **dado que** el sistema opera normalmente,  
@@ -106,7 +106,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **para** obtener la información que necesito de manera rápida y conveniente.  
 **Esto debe suceder** en menos de 2 segundos.
 
-### Consulta de indicador de importancia de cliente
+### [PF-19: Consulta de indicador de importancia de cliente](https://miso-master.atlassian.net/browse/PF-19)
 **Como** componente de RegistroTelefonico  
 **cuando** el usuario da su número de identificación  
 **dado que** el sistema opera normalmente,  
