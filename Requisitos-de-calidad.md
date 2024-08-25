@@ -114,15 +114,6 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **para** que el agente pueda adaptar su atención y servicio de acuerdo al valor del cliente para la empresa.  
 **Esto debe suceder** en menos de 1.5 segundos.
 
-## Disponibilidad
-### [PF-22: Generación de factura](https://miso-master.atlassian.net/browse/PF-22)
-**Como** administrador de una empresa cliente  
-**cuando** se detecta un error en la generación de factura  
-**dado que** el sistema está en operación normal,  
-**quiero** que el componente de facturación se recupere  
-**para** poder acceder a las detallas de la factura y realizar los pagos.  
-**Esto debe suceder** en 2 minutos.
-
 ## Integridad
 ### [PF-26: Actualización de datos personales](https://miso-master.atlassian.net/browse/PF-26)
 **Como** usuario  
