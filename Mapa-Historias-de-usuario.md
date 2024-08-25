@@ -1,5 +1,5 @@
-#### Historias de usuario
-- ![image](https://github.com/user-attachments/assets/8f6f77a0-73aa-4335-bc15-8d0a543cb00a)
+### Historias de usuario
+[![image](https://github.com/user-attachments/assets/3adcac10-efc4-40fe-8500-29ee05cd8bdf)](https://github.com/user-attachments/assets/3adcac10-efc4-40fe-8500-29ee05cd8bdf)
 
-#### Historias de usuario Priorizadas
-- ![image](https://github.com/user-attachments/assets/ae395e54-795a-4445-b5b7-270211a67af8)
+### Historias de usuario priorizadas
+[![image](https://github.com/user-attachments/assets/42ee448d-3e51-4f26-bb03-e0fb8d4eb288)](https://github.com/user-attachments/assets/42ee448d-3e51-4f26-bb03-e0fb8d4eb288)
