@@ -142,7 +142,7 @@ Los requisitos de calidad se definen como historias de arquitectura con el forma
 **Esto debe suceder** sin afectar más que tres componentes.
 
 ## Escalabilidad
-### Registro de incidentes por teléfono
+### [PF-22: Registro de incidentes por teléfono](https://miso-master.atlassian.net/browse/PF-22)
 **Como** usuario de una empresa cliente  
 **cuando** intento reportar un incidente por teléfono  
 **dado que** el sistema opera con carga máxima con respecto a los registros de incidentes,  
