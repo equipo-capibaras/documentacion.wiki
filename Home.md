@@ -52,6 +52,3 @@
 - [Requisitos de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Requisitos-de-calidad)
 - [Selección de tecnologías](https://github.com/equipo-capibaras/documentacion/wiki/Tecnolog%C3%ADas-Seleccionadas)
 - [Backlog de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
-
-
-
