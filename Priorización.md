@@ -2,17 +2,15 @@
 
 Para la priorización de las historias de usuario, primero se completó el mapa de historias de usuario presentado en entregas anteriores. Una vez establecidas todas las historias del proyecto, se seleccionó como base la historia de usuario "Editar usuario", debido a que involucra tareas tanto de backend como de frontend, y por supuesto, de pruebas.
 
-(Imagen de mapa de historias de usuario)
+[![image](https://github.com/user-attachments/assets/3adcac10-efc4-40fe-8500-29ee05cd8bdf)](https://github.com/user-attachments/assets/3adcac10-efc4-40fe-8500-29ee05cd8bdf)
 
 Con la historia de usuario base definida, el equipo procedió a estimar el esfuerzo requerido para cada historia de usuario y posteriormente, se planificaron las historias de usuario que formarían parte de cada uno de los tres sprints, basándose en la [velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo) calculada en puntos disponibles por sprint.
 
-(Imagen de mapa de historias de usuario por sprint)
+[![image](https://github.com/user-attachments/assets/42ee448d-3e51-4f26-bb03-e0fb8d4eb288)](https://github.com/user-attachments/assets/42ee448d-3e51-4f26-bb03-e0fb8d4eb288)
 
 Las historias de usuario marcadas en verde corresponden a los requisitos mínimos solicitados, mientras que las restantes son funcionalidades adicionales que se incluirán en el MVP.
 
-
 En el [backlog](https://miso-master.atlassian.net/jira/software/c/projects/PF/boards/4/backlog?epics=visible), la priorización por sprint se ve reflejada claramente por tableros que se crearon por cada uno.
-
 
 # Priorización Arquitectura
 
@@ -22,7 +20,7 @@ Para la priorización de cada requisito de calidad se tuvo en cuenta 2 aspectos:
 
 Teniendo en cuenta eso, se hizo la priorización utilizando estos dos aspectos como coordenadas, donde A es alto, M medio y B bajo.
 
-![image](https://github.com/user-attachments/assets/dc4768c8-bcea-4c42-89a6-94c5ce07b774)
+[![image](https://github.com/user-attachments/assets/dc4768c8-bcea-4c42-89a6-94c5ce07b774)](https://github.com/user-attachments/assets/dc4768c8-bcea-4c42-89a6-94c5ce07b774)
 
 * PF-17 (A,A)  [Latencia: Acceso a la factura](https://miso-master.atlassian.net/browse/PF-17)
 * PF-23 (A,M)  [Confidencialidad: Incidentes](https://miso-master.atlassian.net/browse/PF-23)
