@@ -32,6 +32,3 @@ Teniendo en cuenta eso, se hizo la priorización utilizando estos dos aspectos c
 * PF-21 (B,A)  [Disponibilidad: Consulta de estado](https://miso-master.atlassian.net/browse/PF-21)
 * PF-32 (B,M)  [Facilidad de integración: Nuevo sistema de procesamiento de correos](https://miso-master.atlassian.net/browse/PF-32)
 * PF-28 (B,M)  [Facilidad de modificación: Actualización del modelo de IA generativa](https://miso-master.atlassian.net/browse/PF-28)
-
-
-[Link Documento Priorizacion.pdf](https://github.com/user-attachments/files/16719964/Priorizacion.pdf)
