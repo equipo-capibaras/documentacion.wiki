@@ -1,3 +1,11 @@
+## Versión 3 - Diagrama de despliegue (Semana 4)
+![Arquitectura ABCall - V2 - Despliegue (3)](https://github.com/user-attachments/assets/58b5abb8-ab1d-4086-8744-0c90f340eb84)
+
+
+Anotaciones:
+- Todos los servicios que se tienen el logo de "Cloud Run" son instancias autoescalables.
+- Todos las bases de datos de "Firestore" son autoescalables.
+
 ## Versión 2 - Diagrama de despliegue (Semana 3)
 [![Despliegue](https://github.com/user-attachments/assets/36e32008-1603-466a-a4ad-76a69d5d8b43)](https://github.com/user-attachments/assets/36e32008-1603-466a-a4ad-76a69d5d8b43)
 
