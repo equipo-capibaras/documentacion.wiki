@@ -1,6 +1,5 @@
 ## Versión 3 - Diagrama de componentes (Semana 4)
-[![Componentes](https://github.com/user-attachments/assets/ee84c2c2-206f-4d36-852f-1726cdf3e0b0)
-
+![Componentes](https://github.com/user-attachments/assets/ee84c2c2-206f-4d36-852f-1726cdf3e0b0)
 
 ## Versión 2 - Diagrama de componentes (Semana 3)
 [![Componentes](https://github.com/user-attachments/assets/e31e8761-8778-4e03-8f70-91c407667caf)](https://github.com/user-attachments/assets/e31e8761-8778-4e03-8f70-91c407667caf)
