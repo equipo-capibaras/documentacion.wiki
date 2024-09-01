@@ -19,15 +19,16 @@
 - [Estimación esfuerzos](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#estimaci%C3%B3n-esfuerzo-actividades)
 
 ## Arquitectura
+- [Documento de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Documento-de-arquitectura)
 - [Visión de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Visi%C3%B3n-de-arquitectura)
 - [Escenarios de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Requisitos-de-calidad)
 - [Priorización de escenarios de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-arquitectura)
 
-### Vistas de arquitectura
-- [Diagrama de contexto](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-contexto)
-- [Diagrama de dominio](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-dominio)
-- [Diagrama de componentes](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-Componentes)
-- [Diagrama de despliegue](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-despliegue)
+### Puntos de vista de arquitectura
+- [Vista de contexto](https://github.com/equipo-capibaras/documentacion/wiki/Vista-de-contexto)
+- [Vista funcional](https://github.com/equipo-capibaras/documentacion/wiki/Vista-funcional)
+- [Vista de despliegue](https://github.com/equipo-capibaras/documentacion/wiki/Vista-de-despliegue)
+- [Vista de información](https://github.com/equipo-capibaras/documentacion/wiki/Vista-de-informaci%C3%B3n)
 
 ## Estrategia de pruebas
 - [Estrategia de pruebas](https://github.com/equipo-capibaras/documentacion/wiki/Estrategia-de-pruebas)
