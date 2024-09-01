@@ -20,3 +20,6 @@ Anotaciones:
 [![Despliegue](https://github.com/user-attachments/assets/3175ea9b-8433-44d9-a86d-9d3ca0b3aa40)](https://github.com/user-attachments/assets/3175ea9b-8433-44d9-a86d-9d3ca0b3aa40)
 </details>
 
+## Modelo de dependencia tecnológica
+### Versión 1 (Semana 4)
+[![Dependencia tecnológica](https://github.com/user-attachments/assets/1a3589f9-1a1f-402c-a3c6-0fe70666c521)](https://github.com/user-attachments/assets/1a3589f9-1a1f-402c-a3c6-0fe70666c521)
