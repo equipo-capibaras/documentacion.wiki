@@ -13,3 +13,7 @@
 ## Modelo de secuencia para seleccionar plan
 ### Versión 1 (Semana 4)
 [![PF-25](https://github.com/user-attachments/assets/403c23f4-ab47-48b8-8baf-38c1674bc8ed)](https://github.com/user-attachments/assets/403c23f4-ab47-48b8-8baf-38c1674bc8ed)
+
+## Modelo de secuencia para consultar incidencia
+### Versión 1 (Semana 4)
+[![PF-23](https://github.com/user-attachments/assets/41bb6fd9-15d0-4aff-9e72-80b36bb8a463)](https://github.com/user-attachments/assets/41bb6fd9-15d0-4aff-9e72-80b36bb8a463)
