@@ -15,3 +15,7 @@
 
 [![Componentes](https://github.com/user-attachments/assets/9ac895bb-df9c-46d0-8990-09bf34c2a3db)](https://github.com/user-attachments/assets/9ac895bb-df9c-46d0-8990-09bf34c2a3db)
 </details>
+
+## Modelo de componentes del componente IAGenerativa
+### Versión 1 (Semana 4)
+[![IAGenerativa](https://github.com/user-attachments/assets/df19387d-05db-461e-9be6-64bf051ff24b)](https://github.com/user-attachments/assets/df19387d-05db-461e-9be6-64bf051ff24b)
