@@ -33,8 +33,8 @@
 
 ### Vistas de arquitectura
 - [Vista de contexto](https://github.com/equipo-capibaras/documentacion/wiki/Vista-de-contexto)
+- [Vista funcional](https://github.com/equipo-capibaras/documentacion/wiki/Vista-funcional)
 - [Diagrama de dominio](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-dominio)
-- [Diagrama de componentes](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-Componentes)
 - [Diagrama de despliegue](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-despliegue)
 
 ## Estrategia de pruebas
