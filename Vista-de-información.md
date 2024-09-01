@@ -17,3 +17,7 @@
 ## Modelo de secuencia para consultar incidencia
 ### Versión 1 (Semana 4)
 [![PF-23](https://github.com/user-attachments/assets/41bb6fd9-15d0-4aff-9e72-80b36bb8a463)](https://github.com/user-attachments/assets/41bb6fd9-15d0-4aff-9e72-80b36bb8a463)
+
+## Modelo de secuencia para consultar incidencias
+### Versión 1 (Semana 4)
+[![PF-24](https://github.com/user-attachments/assets/5e5220a3-123c-4849-a411-19a296a6bd25)](https://github.com/user-attachments/assets/5e5220a3-123c-4849-a411-19a296a6bd25)
