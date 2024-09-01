@@ -34,8 +34,8 @@
 ### Puntos de vista de arquitectura
 - [Vista de contexto](https://github.com/equipo-capibaras/documentacion/wiki/Vista-de-contexto)
 - [Vista funcional](https://github.com/equipo-capibaras/documentacion/wiki/Vista-funcional)
+- [Vista de despliegue](https://github.com/equipo-capibaras/documentacion/wiki/Vista-de-despliegue)
 - [Vista de información](https://github.com/equipo-capibaras/documentacion/wiki/Vista-de-informaci%C3%B3n)
-- [Diagrama de despliegue](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-despliegue)
 
 ## Estrategia de pruebas
 - [Estrategia de pruebas](https://github.com/equipo-capibaras/documentacion/wiki/Estrategia-de-pruebas)
