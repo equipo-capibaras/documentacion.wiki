@@ -1,4 +1,4 @@
-## Diagrama de despliegue
+## Modelo de despliegue
 ### Versión 3 (Semana 4)
 [![Despliegue](https://github.com/user-attachments/assets/2682e127-43bc-405c-bf5c-1062aa786418)](https://github.com/user-attachments/assets/2682e127-43bc-405c-bf5c-1062aa786418)
 
