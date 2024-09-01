@@ -9,3 +9,7 @@
 ## Modelo de secuencia para modificar incidencia
 ### Versión 1 (Semana 4)
 [![PF-27](https://github.com/user-attachments/assets/3ae1fd35-160e-4529-a5b9-d1294df2118b)](https://github.com/user-attachments/assets/3ae1fd35-160e-4529-a5b9-d1294df2118b)
+
+## Modelo de secuencia para seleccionar plan
+### Versión 1 (Semana 4)
+[![PF-25](https://github.com/user-attachments/assets/403c23f4-ab47-48b8-8baf-38c1674bc8ed)](https://github.com/user-attachments/assets/403c23f4-ab47-48b8-8baf-38c1674bc8ed)
