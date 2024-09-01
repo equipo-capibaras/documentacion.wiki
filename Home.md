@@ -32,7 +32,8 @@
 - [Priorización de escenarios de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-arquitectura)
 
 ### Vistas de arquitectura
-- [Diagrama de contexto](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-contexto)
+- [Vista de contexto](https://github.com/equipo-capibaras/documentacion/wiki/Vista-de-contexto)
+  - Modelo de contexto
 - [Diagrama de dominio](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-dominio)
 - [Diagrama de componentes](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-Componentes)
 - [Diagrama de despliegue](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-despliegue)
