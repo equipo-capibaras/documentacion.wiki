@@ -1,1 +1,1 @@
-#  [Link del archivo Estrategia de pruebas.pdf](https://github.com/user-attachments/files/16825331/Estrategia.de.pruebas.1.pdf)
+#  [Link del archivo Estrategia de pruebas.pdf](https://github.com/user-attachments/files/16830708/Estrategia.de.pruebas.pdf)
