@@ -19,3 +19,7 @@
 ## Modelo de componentes del componente IAGenerativa
 ### Versión 1 (Semana 4)
 [![IAGenerativa](https://github.com/user-attachments/assets/df19387d-05db-461e-9be6-64bf051ff24b)](https://github.com/user-attachments/assets/df19387d-05db-461e-9be6-64bf051ff24b)
+
+## Modelo de componentes del componente AppWeb
+### Versión 1 (Semana 4)
+[![AppWeb](https://github.com/user-attachments/assets/52f007f4-16d6-417d-87b1-18af467258f5)](https://github.com/user-attachments/assets/52f007f4-16d6-417d-87b1-18af467258f5)
