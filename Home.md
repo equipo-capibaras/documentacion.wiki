@@ -27,6 +27,7 @@
 - [Estimación esfuerzos](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#estimaci%C3%B3n-esfuerzo-actividades)
 
 ## Arquitectura
+- [Documento de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Documento-de-arquitectura)
 - [Visión de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Visi%C3%B3n-de-arquitectura)
 - [Escenarios de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Requisitos-de-calidad)
 - [Priorización de escenarios de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-arquitectura)
