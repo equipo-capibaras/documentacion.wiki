@@ -31,10 +31,10 @@
 - [Escenarios de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Requisitos-de-calidad)
 - [Priorización de escenarios de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-arquitectura)
 
-### Vistas de arquitectura
+### Puntos de vista de arquitectura
 - [Vista de contexto](https://github.com/equipo-capibaras/documentacion/wiki/Vista-de-contexto)
 - [Vista funcional](https://github.com/equipo-capibaras/documentacion/wiki/Vista-funcional)
-- [Diagrama de dominio](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-dominio)
+- [Vista de información](https://github.com/equipo-capibaras/documentacion/wiki/Vista-de-informaci%C3%B3n)
 - [Diagrama de despliegue](https://github.com/equipo-capibaras/documentacion/wiki/Diagrama-de-despliegue)
 
 ## Estrategia de pruebas
