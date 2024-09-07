@@ -81,20 +81,20 @@ Contando con un equipo de 4 personas, cada uno con 12 horas por semana disponibl
 | 5 | Actualización board del proyecto | 1.4.1 | 2 |
 | 5 | Showcase | 5.1 | 3 |
 | 5 | Asistencia sesión sincrónica | 5.2 | 4 |
-| 6 | Avance de la ejecución de los experimentos de arquitectura sobre validación de ASR | 3.5.2 | 12 |
-| 6 | Avance prototipo web | 4.1 | 12 |
-| 6 | Avance prototipo móvil | 4.2 | 12 |
-| 6 | Documento de arquitectura ajustado | 3.2 | 3 |
-| 6 | Actualización board del proyecto | 1.4.1 | 2 |
+| 6 | Avance de la ejecución de los experimentos de arquitectura sobre validación de ASR | 3.5.2 | 20 |
+| 6 | Avance prototipo web | 4.1 | 9 |
+| 6 | Avance prototipo móvil | 4.2 | 9 |
+| 6 | Documento de arquitectura ajustado | 3.2 | 2 |
+| 6 | Actualización board del proyecto | 1.4.1 | 1 |
 | 6 | Showcase | 5.1 | 3 |
 | 6 | Asistencia sesión sincrónica | 5.2 | 4 |
-| 7 | Versión final del prototipo web | 4.1 | 10 |
-| 7 | Versión final del prototipo móvil | 4.2 | 10 |
-| 7 | Resultados finales de experimentación | 3.5.2 | 7 |
-| 7 | Documento de arquitectura ajustado | 3.2 | 4 |
-| 7 | Versión inicial del plan de trabajo para los sprints 1, 2 y 3 | 1.4.2 | 4 |
-| 7 | Versión inicial del detalle de historias de usuario, refinadas para el Sprint 1 | 1.4.1.1.2 | 4 |
-| 7 | Actualización board del proyecto | 1.4.1 | 2 |
+| 7 | Versión final del prototipo web | 4.1 | 8 |
+| 7 | Versión final del prototipo móvil | 4.2 | 8 |
+| 7 | Resultados finales de experimentación | 3.5.2 | 17 |
+| 7 | Documento de arquitectura ajustado | 3.2 | 1 |
+| 7 | Versión inicial del plan de trabajo para los sprints 1, 2 y 3 | 1.4.2 | 3 |
+| 7 | Versión inicial del detalle de historias de usuario, refinadas para el Sprint 1 | 1.4.1.1.2 | 3 |
+| 7 | Actualización board del proyecto | 1.4.1 | 1 |
 | 7 | Showcase | 5.1 | 3 |
 | 7 | Asistencia sesión sincrónica | 5.2 | 4 |
 | 8 | Documento final de arquitectura | 3.2 | 10 |
