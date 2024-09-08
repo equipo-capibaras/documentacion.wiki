@@ -30,6 +30,10 @@
 - [Vista de despliegue](https://github.com/equipo-capibaras/documentacion/wiki/Vista-de-despliegue)
 - [Vista de información](https://github.com/equipo-capibaras/documentacion/wiki/Vista-de-informaci%C3%B3n)
 
+### Experimentos
+- [Escalabilidad: Consulta de estado (PF-31)](https://github.com/equipo-capibaras/documentacion/wiki/Experimento-%E2%80%90-Escalabilidad-(PF%E2%80%9031))
+- [Latencia: Acceso a la factura (PF-17)](https://github.com/equipo-capibaras/documentacion/wiki/Experimento-%E2%80%90-Latencia-(PF%E2%80%9017))
+
 ## Estrategia de pruebas
 - [Estrategia de pruebas](https://github.com/equipo-capibaras/documentacion/wiki/Estrategia-de-pruebas)
 
