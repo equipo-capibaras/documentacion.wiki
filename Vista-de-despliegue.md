@@ -21,5 +21,12 @@ Anotaciones:
 </details>
 
 ## Modelo de dependencia tecnológica
+### Versión 2 (Semana 6)
+[![Dependencia tecnológica](https://github.com/user-attachments/assets/045415b6-2373-4570-84c7-8f0c929176ad)](https://github.com/user-attachments/assets/045415b6-2373-4570-84c7-8f0c929176ad)
+
 ### Versión 1 (Semana 4)
+<details>
+<summary>Clic para ver el modelo</summary>
+
 [![Dependencia tecnológica](https://github.com/user-attachments/assets/1a3589f9-1a1f-402c-a3c6-0fe70666c521)](https://github.com/user-attachments/assets/1a3589f9-1a1f-402c-a3c6-0fe70666c521)
+</details>
