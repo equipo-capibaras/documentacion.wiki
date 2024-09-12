@@ -1,10 +1,17 @@
 ## Modelo de despliegue
-### Versión 3 (Semana 4)
-[![Despliegue](https://github.com/user-attachments/assets/2682e127-43bc-405c-bf5c-1062aa786418)](https://github.com/user-attachments/assets/2682e127-43bc-405c-bf5c-1062aa786418)
+### Versión 4 (Semana 6)
+[![Despliegue](https://github.com/user-attachments/assets/f60b3e64-d21f-42fb-ae4b-3e5c00d8b059)](https://github.com/user-attachments/assets/f60b3e64-d21f-42fb-ae4b-3e5c00d8b059)
 
 Anotaciones:
 - Todos los servicios que se tienen el logo de "Cloud Run" son instancias autoescalables.
 - Todas las bases de datos de "Firestore" son autoescalables.
+
+### Versión 3 (Semana 4)
+<details>
+<summary>Clic para ver el modelo</summary>
+
+[![Despliegue](https://github.com/user-attachments/assets/2682e127-43bc-405c-bf5c-1062aa786418)](https://github.com/user-attachments/assets/2682e127-43bc-405c-bf5c-1062aa786418)
+</details>
 
 ### Versión 2 (Semana 3)
 <details>
