@@ -1,6 +1,13 @@
 ## Modelo de componentes
+### Versión 4 (Semana 6)
+[![Componentes](https://github.com/user-attachments/assets/75a5be99-7d76-4613-909c-d98b884137f8)](https://github.com/user-attachments/assets/75a5be99-7d76-4613-909c-d98b884137f8)
+
 ### Versión 3 (Semana 4)
+<details>
+<summary>Clic para ver el modelo</summary>
+
 [![Componentes](https://github.com/user-attachments/assets/e609a947-a9de-4ce0-b874-e28277d182ad)](https://github.com/user-attachments/assets/e609a947-a9de-4ce0-b874-e28277d182ad)
+</details>
 
 ### Versión 2 (Semana 3)
 <details>
