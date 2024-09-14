@@ -41,7 +41,7 @@
 
 ### Experimentos
 - [Escalabilidad: Consulta de estado (PF-31)](https://github.com/equipo-capibaras/documentacion/wiki/Experimento-%E2%80%90-Escalabilidad-(PF%E2%80%9031))
-- [Análisis y resultados ‐ Escalabilidad Consulta de estado (PF‐31)](https://github.com/equipo-capibaras/documentacion/wiki/An%C3%A1lisis-y-resultados-%E2%80%90-Experimento-%E2%80%90-Escalabilidad-(PF%E2%80%9031))
+- [Análisis y resultados ‐ Escalabilidad: Consulta de estado (PF‐31)](https://github.com/equipo-capibaras/documentacion/wiki/An%C3%A1lisis-y-resultados-%E2%80%90-Escalabilidad:-Consulta-de-estado-(PF%E2%80%9031))
 - [Latencia: Acceso a la factura (PF-17)](https://github.com/equipo-capibaras/documentacion/wiki/Experimento-%E2%80%90-Latencia-(PF%E2%80%9017))
 
 ## Estrategia de pruebas
