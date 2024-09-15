@@ -44,7 +44,7 @@
 - [Latencia: Acceso a la factura (PF-17)](https://github.com/equipo-capibaras/documentacion/wiki/Experimento-%E2%80%90-Latencia-(PF%E2%80%9017))
 
 ## UX
-- [Documentación]()
+- [Documentación](https://github.com/equipo-capibaras/documentacion/wiki/Documentaci%C3%B3n-UX)
 
 ## Estrategia de pruebas
 - [Estrategia de pruebas](https://github.com/equipo-capibaras/documentacion/wiki/Estrategia-de-pruebas)
