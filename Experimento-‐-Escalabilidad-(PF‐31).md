@@ -1,1 +1,3 @@
-# [Link del archivo](https://github.com/user-attachments/files/16922171/Experimento.-.Escalabilidad.pdf)
+- [Diseño del experimento](https://github.com/user-attachments/files/16922171/Experimento.-.Escalabilidad.pdf)
+- [Repositorio](https://github.com/equipo-capibaras/experimento-escalabilidad)
+- [Resultados](https://github.com/user-attachments/files/17003842/AAS-H510.Escalabilidad.pdf)
