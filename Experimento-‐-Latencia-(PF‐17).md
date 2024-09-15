@@ -1,2 +1,3 @@
 - [Diseño del experimento](https://github.com/user-attachments/files/16922203/Experimento.-.Latencia.pdf)
 - [Repositorio](https://github.com/equipo-capibaras/experimento-latencia)
+- [Resultados](https://github.com/user-attachments/files/17006755/AAS-H510.latencia.pdf)
