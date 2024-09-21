@@ -42,6 +42,7 @@
 - [Documentación](https://github.com/equipo-capibaras/documentacion/wiki/Documentaci%C3%B3n-UX)
 - [Mockups mobile](https://github.com/equipo-capibaras/documentacion/wiki/Mockups-mobile)
 - [Mockups web](https://github.com/equipo-capibaras/documentacion/wiki/Mockups-web)
+- [Pruebas exploratorias](https://github.com/equipo-capibaras/documentacion/wiki/Pruebas-exploratorias)
 
 ## Estrategia de pruebas
 - [Estrategia de pruebas](https://github.com/equipo-capibaras/documentacion/wiki/Estrategia-de-pruebas)
