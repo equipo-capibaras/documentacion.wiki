@@ -6,7 +6,7 @@ Para la priorización de las historias de usuario, primero se completó el mapa 
 
 Con la historia de usuario base definida, el equipo procedió a estimar el esfuerzo requerido para cada historia de usuario y posteriormente, se planificaron las historias de usuario que formarían parte de cada uno de los tres sprints, basándose en la [velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo) calculada en puntos disponibles por sprint.
 
-[![image](https://github.com/user-attachments/assets/42ee448d-3e51-4f26-bb03-e0fb8d4eb288)](https://github.com/user-attachments/assets/42ee448d-3e51-4f26-bb03-e0fb8d4eb288)
+[![image](https://github.com/user-attachments/assets/4341f030-f4b6-4d84-8c30-f9accf69f143)](https://github.com/user-attachments/assets/4341f030-f4b6-4d84-8c30-f9accf69f143)
 
 Las historias de usuario marcadas en verde corresponden a los requisitos mínimos solicitados, mientras que las restantes son funcionalidades adicionales que se incluirán en el MVP.
 
