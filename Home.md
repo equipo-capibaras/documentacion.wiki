@@ -20,6 +20,8 @@
 - [Mapa de historias de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Mapa-de-historias-de-usuario)
 - [Backlog](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
 - [Backlog de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
+- [Velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo)
+- [Priorización Historias de Usuario](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-historias-de-usuario)
 
 ## Alcance del proyecto
 - [EDT Tabular](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#tabular)
@@ -54,8 +56,7 @@
 ## Historias de usuario
 - [Mapa Historias de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Mapa-Historias-de-usuario)
 - [Historias de usuario](https://miso-master.atlassian.net/jira/software/c/projects/PF/boards/4/backlog?epics=visible)
-- [Velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo)
-- [Priorización Historias de Usuario](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-historias-de-usuario)
+
 
 ## Hoja de trabajo
 - [Objetivos de negocio](https://github.com/equipo-capibaras/documentacion/wiki/Objetivos-de-negocio)
