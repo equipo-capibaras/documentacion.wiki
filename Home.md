@@ -53,11 +53,6 @@
 ## Estrategia de pruebas
 - [Estrategia de pruebas](https://github.com/equipo-capibaras/documentacion/wiki/Estrategia-de-pruebas)
 
-## Historias de usuario
-- [Mapa Historias de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Mapa-Historias-de-usuario)
-- [Historias de usuario](https://miso-master.atlassian.net/jira/software/c/projects/PF/boards/4/backlog?epics=visible)
-
-
 ## Hoja de trabajo
 - [Objetivos de negocio](https://github.com/equipo-capibaras/documentacion/wiki/Objetivos-de-negocio)
 - [Restricciones de negocio y de tecnología](https://github.com/equipo-capibaras/documentacion/wiki/Restricciones)
