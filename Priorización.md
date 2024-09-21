@@ -2,7 +2,7 @@
 
 Para la priorización de las historias de usuario, primero se completó el mapa de historias de usuario presentado en entregas anteriores. Una vez establecidas todas las historias del proyecto, se seleccionó como base la historia de usuario "Editar usuario", debido a que involucra tareas tanto de backend como de frontend, y por supuesto, de pruebas.
 
-[![image](https://github.com/user-attachments/assets/3adcac10-efc4-40fe-8500-29ee05cd8bdf)](https://github.com/user-attachments/assets/3adcac10-efc4-40fe-8500-29ee05cd8bdf)
+[![image](https://github.com/user-attachments/assets/a8c45608-393f-41df-97b3-9062ca8e805b)](https://github.com/user-attachments/assets/a8c45608-393f-41df-97b3-9062ca8e805b)
 
 Con la historia de usuario base definida, el equipo procedió a estimar el esfuerzo requerido para cada historia de usuario y posteriormente, se planificaron las historias de usuario que formarían parte de cada uno de los tres sprints, basándose en la [velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo) calculada en puntos disponibles por sprint.
 
