@@ -22,6 +22,7 @@
 - [Backlog de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
 - [Velocidad del equipo](https://github.com/equipo-capibaras/documentacion/wiki/Velocidad-del-equipo)
 - [Priorización Historias de Usuario](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-historias-de-usuario)
+- [Plan semanal](https://github.com/equipo-capibaras/documentacion/wiki/Plan-semanal)
 
 ## Alcance del proyecto
 - [EDT Tabular](https://github.com/equipo-capibaras/documentacion/wiki/Alcance-del-proyecto#tabular)
