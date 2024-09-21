@@ -11,12 +11,8 @@ Durante las pruebas realizadas en el prototipo web se identificaron varios aspec
 
 ## Prototipo móvil
 En las pruebas realizadas en el prototipo móvil se pudo evidenciar varias cosas a corregir:
-1. En el registro, cuando una lista de empresas sea muy extensa, el dropdown puede llegar a ser muy extenso. 
-2. No se sabe cuando un incidente cambió de estado desde la lista de estados.
+1. [Dropdown de empresas extenso en el registro](https://github.com/equipo-capibaras/documentacion/issues/92) 
+2. [Falta de visual para indicar cambio de estado en incidentes](https://github.com/equipo-capibaras/documentacion/issues/93)
 
 # Ajustes realizados
-## Prototipo web
-En las pruebas realizadas en el prototipo web se pudo evidenciar varias cosas a corregir:
-1. Se cambió el label del
-2. El logo del botón de asistencia IA no es suficiente para remarcar que es el asistente IA..
-3. Para volver al home lo usual es dando click al logo de la app.
+Los ajustes realizados se pueden evidenciar en los comentarios de cada issue.
