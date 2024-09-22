@@ -40,8 +40,8 @@
 
 ## UX
 - [Documentación](https://github.com/equipo-capibaras/documentacion/wiki/Documentaci%C3%B3n-UX)
-- [Prototipo mobile](https://github.com/equipo-capibaras/documentacion/wiki/Prototipo-mobile)
-- [Prototipo web](https://github.com/equipo-capibaras/documentacion/wiki/Prototipo-web)
+- [Mockups y Prototipo mobile](https://github.com/equipo-capibaras/documentacion/wiki/Mockups-y-Prototipo-mobile)
+- [Mockups y Prototipo web](https://github.com/equipo-capibaras/documentacion/wiki/Mockups-y-Prototipo-web)
 - [Pruebas exploratorias](https://github.com/equipo-capibaras/documentacion/wiki/Pruebas-exploratorias)
 
 ## Estrategia de pruebas
