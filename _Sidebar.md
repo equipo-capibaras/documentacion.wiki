@@ -56,3 +56,6 @@
 
 ## Lecciones aprendidas
 - [Lecciones aprendidas](https://github.com/equipo-capibaras/documentacion/wiki/Lecciones-aprendidas)
+
+## Retrospectiva
+- [Retrospectiva](https://github.com/equipo-capibaras/documentacion/wiki/Retrospectiva)
