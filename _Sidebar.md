@@ -54,8 +54,8 @@
 - [Selección de tecnologías](https://github.com/equipo-capibaras/documentacion/wiki/Tecnolog%C3%ADas-Seleccionadas)
 - [Backlog de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Backlog)
 
-## Lecciones aprendidas
-- [Lecciones aprendidas](https://github.com/equipo-capibaras/documentacion/wiki/Lecciones-aprendidas)
-
 ## Retrospectiva
 - [Retrospectiva](https://github.com/equipo-capibaras/documentacion/wiki/Retrospectiva)
+
+## Lecciones aprendidas
+- [Lecciones aprendidas](https://github.com/equipo-capibaras/documentacion/wiki/Lecciones-aprendidas)
