@@ -26,6 +26,7 @@
 - [Visión de arquitectura](https://github.com/equipo-capibaras/documentacion/wiki/Visi%C3%B3n-de-arquitectura)
 - [Escenarios de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Requisitos-de-calidad)
 - [Priorización de escenarios de calidad](https://github.com/equipo-capibaras/documentacion/wiki/Priorizaci%C3%B3n#priorizaci%C3%B3n-arquitectura)
+- [Documentación técnica](https://github.com/equipo-capibaras/documentacion/wiki/Documentaci%C3%B3n-t%C3%A9cnica)
 
 ### Puntos de vista de arquitectura
 - [Vista de contexto](https://github.com/equipo-capibaras/documentacion/wiki/Vista-de-contexto)
