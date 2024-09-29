@@ -51,6 +51,8 @@
 - [Mockups y Prototipo mobile](https://github.com/equipo-capibaras/documentacion/wiki/Mockups-y-Prototipo-mobile)
 - [Mockups y Prototipo web](https://github.com/equipo-capibaras/documentacion/wiki/Mockups-y-Prototipo-web)
 - [Pruebas exploratorias](https://github.com/equipo-capibaras/documentacion/wiki/Pruebas-exploratorias)
+- [Guía de usuario mobile](https://github.com/equipo-capibaras/documentacion/wiki/Gu%C3%ADa-de-usuario)
+- [Guía de usuario web](https://github.com/equipo-capibaras/documentacion/wiki/Gu%C3%ADa-de-usuario)
 
 ## Estrategia de pruebas
 - [Estrategia de pruebas](https://github.com/equipo-capibaras/documentacion/wiki/Estrategia-de-pruebas)
