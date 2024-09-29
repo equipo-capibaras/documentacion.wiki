@@ -69,8 +69,3 @@
 
 ## Lecciones aprendidas
 - [Lecciones aprendidas](https://github.com/equipo-capibaras/documentacion/wiki/Lecciones-aprendidas)
-
-## Guía Técnica 
-- [Documentación Técnica ](https://uniandes-my.sharepoint.com/:w:/r/personal/l_osorioj_uniandes_edu_co/Documents/Maestr%C3%ADa%20en%20Ing%20software/semestre%20final%201/proyecto%20final%201/Semana%208/Documentaci%C3%B3n%20t%C3%A9cnica.docx?d=w2f1df615ee234bd2ba09214a47e68897&csf=1&web=1&e=N7wq1g)
-- [Guía de usuario web](https://github.com/user-attachments/files/17175638/GuiadeUsuarioAppWeb.pdf)
-- [Guía de usuario mobile](https://github.com/user-attachments/files/17175637/Guia.de.Usuario.App.Mobile.pdf)
