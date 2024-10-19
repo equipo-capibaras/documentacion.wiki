@@ -99,7 +99,7 @@
 |------------------------------------|-----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
 | Consultar Sonarqube más frecuente. | Para aprender temprano en la iteración sobre problemas y evitar acumular deuda técnica. | Incorporar la revisión de Sonarqube como parte de la definition of done de las historias de usuario. |
 
-# Revisión Grupal
+# Evaluación Grupal
 
 ## Acciones de Mejora
 * Hacer uso de las herramientas de revisión estática con las que se cuenta (SonarQube, Lint).
