@@ -101,12 +101,16 @@
 
 # Evaluación Grupal
 
-## Que Salió Bien
+## Qué Salió Bien
 * Buena disposición dentro del equipo para solución de problemas.
 * Pipelines de integración y despliegue continuo exitosos.
 * Se tuvo una muy buena cobertura de pruebas unitarias en cada uno de los repositorios.
 * Muy buena comunicación
 
+## Qué No Salió Bien
+* Parar por alto las recomendaciones de CodeRabbit en las revisiones automáticas en los Pull Request.
+* Realizar trabajo adicional al no tener en cuenta las evaluaciones de Sonar y Lint.
+* No se actualizaron los tableros de Jira a tiempo.
 
 ## Acciones de Mejora
 * Hacer uso de las herramientas de revisión estática con las que se cuenta (SonarQube, Lint).
