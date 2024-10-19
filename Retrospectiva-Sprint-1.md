@@ -88,7 +88,7 @@
 
 | ¿Qué debo empezar hacer? (ADD)                                               | ¿Por qué debo empezar hacer esto?                                                                        | ¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?                                          |
 |------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
-| Añadir al Kanban tareas comunes como crear la configuración de TypeORM, etc. | Para coordinar mejor estas tareas en el equipo y evitar trabajo duplicado y conflictos durante el merge. | Agregar estas tareas al tablero kanban durante el planeamiento de la semana y asignarlas a un integrante. |
+| Añadir al Kanban tareas comunes como crear la configuración de infraestructura, etc. | Para coordinar mejor estas tareas en el equipo y evitar trabajo duplicado y conflictos durante el merge. | Agregar estas tareas al tablero kanban durante el planeamiento de la semana y asignarlas a un integrante. |
 
 | ¿Qué debo seguir haciendo? (KEEP)                                                | ¿Por qué quiero seguir haciéndolo?                                                         | ¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?                                                         |
 |----------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
@@ -97,7 +97,7 @@
 
 | ¿Qué debo hacer mejor? (IMPROVE)   | ¿Por qué debo hacer más de esto?                                                        | ¿Qué acciones o compromisos me ayudarían a hacer más de esto?                                       |
 |------------------------------------|-----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
-| Consultar Sonarqube más frecuente. | Para aprender temprano en la iteración sobre problemas y evitar acumular deuda técnica. | Incorporar la revisión de Sonarqube como parte de la definition of done de las historias de usuario. |
+| Consultar a CodeRabbit (Revisión de código por IA) más frecuente durante el desarrollo de una HU. | Para aprender temprano en la iteración sobre problemas y evitar acumular deuda técnica. | Incorporar los comentarios del bot como parte de la definition of done de las historias de usuario. |
 
 # Evaluación Grupal
 
