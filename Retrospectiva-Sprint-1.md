@@ -101,6 +101,13 @@
 
 # Evaluación Grupal
 
+## Que Salió Bien
+* Buena disposición dentro del equipo para solución de problemas.
+* Pipelines de integración y despliegue continuo exitosos.
+* Se tuvo una muy buena cobertura de pruebas unitarias en cada uno de los repositorios.
+* Muy buena comunicación
+
+
 ## Acciones de Mejora
 * Hacer uso de las herramientas de revisión estática con las que se cuenta (SonarQube, Lint).
 * Seguir las recomendaciones que CodeRabbit propone en el código antes de aprobar un Pull Request.
