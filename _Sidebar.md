@@ -61,6 +61,7 @@
 ## Retrospectiva
 - [Retrospectiva](https://github.com/equipo-capibaras/documentacion/wiki/Retrospectiva)
 - [Retrospectiva Sprint 1](https://github.com/equipo-capibaras/documentacion/wiki/Retrospectiva-Sprint-1)
+- [Retrospectiva Sprint 2](https://github.com/equipo-capibaras/documentacion/wiki/Retrospectiva-Sprint-2)
 
 ## Lecciones aprendidas
 - [Lecciones aprendidas](https://github.com/equipo-capibaras/documentacion/wiki/Lecciones-aprendidas)
