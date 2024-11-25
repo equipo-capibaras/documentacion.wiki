@@ -74,3 +74,9 @@
 
 ## Lecciones aprendidas
 - [Lecciones aprendidas](https://github.com/equipo-capibaras/documentacion/wiki/Lecciones-aprendidas)
+
+## Documentación del producto final
+- [Guía de usuario](https://github.com/equipo-capibaras/documentacion/wiki/Gu%C3%ADa-de-usuario)
+- [Documentación técnica](https://github.com/equipo-capibaras/documentacion/wiki/Documentaci%C3%B3n-t%C3%A9cnica)
+- [Documentación ASRs](https://github.com/equipo-capibaras/documentacion/wiki/Documentaci%C3%B3n-ASRs)
+- [Inventario de pruebas](https://github.com/equipo-capibaras/documentacion/wiki/Inventario-de-pruebas)
